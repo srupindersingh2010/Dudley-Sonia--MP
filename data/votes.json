@@ -1,12 +1,30 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-11-29T15:55:48+00:00",
-  "checked_at": "2026-11-29T15:55:48+00:00",
+  "retrieved_at": "2026-11-30T19:49:33+00:00",
+  "checked_at": "2026-11-30T19:49:33+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Finance Bill: New Clause 1",
+        "date": "2026-11-30T19:12:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2500",
+        "summary": "No recorded vote",
+        "vote": "No recorded vote",
+        "division_id": 2500,
+        "publication_updated": "2026-11-30T19:25:20"
+      },
+      {
+        "title": "Finance Bill: Clause 3 stand part",
+        "date": "2026-11-30T18:58:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2499",
+        "summary": "No recorded vote",
+        "vote": "No recorded vote",
+        "division_id": 2499,
+        "publication_updated": "2026-11-30T19:12:18"
+      },
       {
         "title": "Opposition day: Restoration and renewal of the Palace of Westminster",
         "date": "2026-11-25T17:56:00",
@@ -213,31 +231,13 @@
         "vote": "No",
         "division_id": 2474,
         "publication_updated": "2026-11-04T14:03:23"
-      },
-      {
-        "title": "Sporting Events Bill [Lords] Report: New Clause 1",
-        "date": "2026-11-04T13:35:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2473",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2473,
-        "publication_updated": "2026-11-04T14:04:17"
-      },
-      {
-        "title": "Draft Private Rented Sector Database Regulations 2026",
-        "date": "2026-11-04T00:00:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2472",
-        "summary": "Aye",
-        "vote": "Aye",
-        "division_id": 2472,
-        "publication_updated": "2026-11-10T14:35:05"
       }
     ],
-    "period_start": "2026-08-31",
-    "period_end": "2026-11-29",
+    "period_start": "2026-09-01",
+    "period_end": "2026-11-30",
     "total_divisions": 25,
-    "recorded_votes": 25,
-    "participation_percent": 100.0,
+    "recorded_votes": 23,
+    "participation_percent": 92.0,
     "note": "Recorded voting participation over the last 90 days: recorded votes (including tellers) divided by all published Commons divisions in that period. This is not a measure of attendance in Parliament. No recorded vote does not establish absence or the reason, and is not automatically an abstention. Read the exact division motion before interpreting a vote."
   }
 }

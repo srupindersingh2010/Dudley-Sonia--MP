@@ -1,12 +1,42 @@
 {
   "key": "speeches",
   "source": "https://hansard.parliament.uk/search/Contributions?memberId=5274",
-  "retrieved_at": "2026-11-29T15:55:48+00:00",
-  "checked_at": "2026-11-29T15:55:48+00:00",
+  "retrieved_at": "2026-11-30T19:49:33+00:00",
+  "checked_at": "2026-11-30T19:49:33+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Curriculum and Assessment Reform",
+        "date": "2026-11-30",
+        "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/E991E9C7-DFCA-4A7A-AF37-8015845E3913/CurriculumAndAssessmentReform#contribution-429C0DBE-DCFA-46D4-8439-428D62F0E877",
+        "summary": "I welcome the changes that my right hon. Friend has announced to our school curriculum. A recent study shows that 76% of teachers believe that children are leaving school with inadequate money management skills. How will the curriculum changes ensure that young people are financially literate and work-ready, and how will it be tailored to our children with special educational needs and disabilities?",
+        "section": "Commons Chamber",
+        "member_id": 5274,
+        "id": "429C0DBE-DCFA-46D4-8439-428D62F0E877",
+        "quote": true
+      },
+      {
+        "title": "Reservists",
+        "date": "2026-11-30",
+        "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/62BA0B9B-987A-4C56-8291-1370A86B498C/Reservists#contribution-46931A39-D79D-4200-A7B8-D6DAB97AB43C",
+        "summary": "I recently went to see the reservists at the B Squadron Royal Yeomanry in Dudley, and their commander, Lieutenant Colonel Mathew Bonner. Many reservists raised their lack of ability to take off time for their reservist duties. I recognise that many employers accommodate for reservist duties and are a gold standard on the defence employer recognition scheme. However, a voluntary scheme leaves too many people unable to join the reserves or to take their annual leave so that they can participate. Will my hon. Friend meet me to discuss implementing statutory time off work for reservists?",
+        "section": "Commons Chamber",
+        "member_id": 5274,
+        "id": "46931A39-D79D-4200-A7B8-D6DAB97AB43C",
+        "quote": true
+      },
+      {
+        "title": "Reservists",
+        "date": "2026-11-30",
+        "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/62BA0B9B-987A-4C56-8291-1370A86B498C/Reservists#contribution-1CC310B0-9DED-44B0-A820-EA9EC5C46179",
+        "summary": "3. What steps he is taking to help reservists take time off work for reserve duties.",
+        "section": "Commons Chamber",
+        "member_id": 5274,
+        "id": "1CC310B0-9DED-44B0-A820-EA9EC5C46179",
+        "quote": true
+      },
       {
         "title": "Access to Finance: Women",
         "date": "2026-11-26",
@@ -176,39 +206,9 @@
         "member_id": 5274,
         "id": "380276DF-62D1-41F9-B154-09B4FA142EF7",
         "quote": true
-      },
-      {
-        "title": "Topical Questions",
-        "date": "2026-10-26",
-        "url": "https://hansard.parliament.uk/Commons/2026-10-26/debates/2B2AA6A1-427E-409D-B498-AC13323B1A92/TopicalQuestions#contribution-FE87160B-CE0E-4DD6-AA92-83C95FA2EFB7",
-        "summary": "The police funding formula disadvantages towns such as Dudley. We know that visible policing in town centres is essential when rebuilding public trust. Does my right hon. Friend agree that the formula needs updating to deliver fairer funding to Dudley, and that residents in St James’s should vote on 29 October for our Labour candidate Caroline Reid, who champions safer streets?",
-        "section": "Commons Chamber",
-        "member_id": 5274,
-        "id": "FE87160B-CE0E-4DD6-AA92-83C95FA2EFB7",
-        "quote": true
-      },
-      {
-        "title": "Business of the House",
-        "date": "2026-10-22",
-        "url": "https://hansard.parliament.uk/Commons/2026-10-22/debates/B3153003-E558-4391-9844-FE89EE2971A1/BusinessOfTheHouse#contribution-3C3E26F8-6682-4F3B-9B03-39FC3CF827AA",
-        "summary": "Adam Bradley and James Bragg have opened the Forge youth centre in Dudley town centre, investing their own money, backed by the Government’s Pride in Place funding. That fantastic facility will help young people build skills, gain work and form lifelong relationships. Will the Leader of the House congratulate all involved and make time for a debate on youth provision in Dudley town centre?",
-        "section": "Commons Chamber",
-        "member_id": 5274,
-        "id": "3C3E26F8-6682-4F3B-9B03-39FC3CF827AA",
-        "quote": true
-      },
-      {
-        "title": "Procurement: Dudley",
-        "date": "2026-10-19",
-        "url": "https://hansard.parliament.uk/Commons/2026-10-19/debates/2A24F44A-37FA-4282-B4B1-CCAC420DBB25/ProcurementDudley#contribution-E61B2947-3489-4D8D-9FB9-93ABB8003D91",
-        "summary": "I wholeheartedly support the Government’s ambition to buy British, and there should be no difference in defence. I take this opportunity to thank the Minister for his defence roundtable being held in Dudley later this year. Can my hon. Friend outline what proactive work has been done to make new small and medium-sized enterprise supply chains in Dudley and outline how industrial bases such as the Pensnett estate in Dudley are well placed to benefit from future defence investment and procurement opportunities?",
-        "section": "Commons Chamber",
-        "member_id": 5274,
-        "id": "E61B2947-3489-4D8D-9FB9-93ABB8003D91",
-        "quote": true
       }
     ],
-    "total": 214,
+    "total": 217,
     "note": "Latest 20 spoken contributions, including oral questions and interventions. Extracts are Sonia Kumar’s words in the official record, not site commentary. Follow the source link for the full debate and context."
   }
 }

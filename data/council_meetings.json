@@ -1,8 +1,8 @@
 {
   "key": "council_meetings",
   "source": "https://dudley.cmis.uk.com/Meetings.aspx",
-  "retrieved_at": "2026-11-29T15:55:48+00:00",
-  "checked_at": "2026-11-29T15:55:48+00:00",
+  "retrieved_at": "2026-11-30T19:49:33+00:00",
+  "checked_at": "2026-11-30T19:49:33+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -138,7 +138,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/468/Default.aspx": {
         "items": [
@@ -233,7 +233,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/554/Default.aspx": {
         "items": [
@@ -283,7 +283,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/505/Default.aspx": {
         "items": [
@@ -342,7 +342,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/548/Default.aspx": {
         "items": [
@@ -365,7 +365,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/553/Default.aspx": {
         "items": [
@@ -415,7 +415,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/482/Default.aspx": {
         "items": [
@@ -474,7 +474,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/504/Default.aspx": {
         "items": [
@@ -533,7 +533,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/484/Default.aspx": {
         "items": [
@@ -574,7 +574,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/485/Default.aspx": {
         "items": [
@@ -669,7 +669,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/486/Default.aspx": {
         "items": [
@@ -755,7 +755,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/555/Default.aspx": {
         "items": [
@@ -787,7 +787,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/556/Default.aspx": {
         "items": [
@@ -846,7 +846,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/549/Default.aspx": {
         "items": [
@@ -941,7 +941,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/488/Default.aspx": {
         "items": [
@@ -1027,7 +1027,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/489/Default.aspx": {
         "items": [
@@ -1104,7 +1104,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/490/Default.aspx": {
         "items": [
@@ -1199,7 +1199,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/491/Default.aspx": {
         "items": [
@@ -1258,7 +1258,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/492/Default.aspx": {
         "items": [
@@ -1317,7 +1317,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/522/Default.aspx": {
         "items": [
@@ -1376,7 +1376,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/559/Default.aspx": {
         "items": [
@@ -1390,11 +1390,11 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/558/Default.aspx": {
         "items": [],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/557/Default.aspx": {
         "items": [
@@ -1417,7 +1417,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/551/Default.aspx": {
         "items": [
@@ -1485,7 +1485,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/494/Default.aspx": {
         "items": [
@@ -1562,11 +1562,11 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/530/Default.aspx": {
         "items": [],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/531/Default.aspx": {
         "items": [
@@ -1634,7 +1634,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/532/Default.aspx": {
         "items": [
@@ -1711,7 +1711,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/533/Default.aspx": {
         "items": [
@@ -1788,7 +1788,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/534/Default.aspx": {
         "items": [
@@ -1865,7 +1865,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/535/Default.aspx": {
         "items": [
@@ -1942,7 +1942,7 @@
             "summary": "Dudley Council committee schedule. Check the agenda for public access and any changes."
           }
         ],
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       }
     },
     "source_checks": [
@@ -1953,157 +1953,157 @@
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/550/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/468/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/554/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/505/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/548/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/553/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/482/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/504/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/484/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/485/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/486/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/555/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/556/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/549/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/488/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/489/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/490/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/491/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/492/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/522/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/559/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/558/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/557/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/551/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/494/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/530/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/531/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/532/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/533/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/534/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       },
       {
         "url": "https://dudley.cmis.uk.com/Committees/2015Onwards/tabid/131/ctl/ViewCMIS_CommitteeDetails/mid/616/id/535/Default.aspx",
         "status": "ok",
-        "retrieved_at": "2026-11-29T15:55:48.707477+00:00"
+        "retrieved_at": "2026-11-30T19:49:33.050163+00:00"
       }
     ],
     "note": "Dudley uses CMIS, not Modern.gov. The next 30 days combine the current public calendar and individual committee schedules. Confirm dates, cancellations and public access on the agenda. These are council meetings, not a record of Sonia Kumar’s attendance."
