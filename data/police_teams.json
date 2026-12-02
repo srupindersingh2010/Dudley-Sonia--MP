@@ -1,8 +1,8 @@
 {
   "key": "police_teams",
   "source": "https://data.police.uk/docs/method/neighbourhoods/",
-  "retrieved_at": "2026-11-30T19:49:33+00:00",
-  "checked_at": "2026-11-30T19:49:33+00:00",
+  "retrieved_at": "2026-12-02T03:46:55+00:00",
+  "checked_at": "2026-12-02T03:46:55+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -126,32 +126,26 @@
           {
             "issue": "Local business’s in the Merry Hill Centre, Brierley Hill High Street and Wordsley have told us that they are concerned with the level of shop theft. Although we have seen an increase in positive results and action. Thefts from shops will still remain a priority especially coming to the summer holiday period. We are working in partnership with Dudley Trading Standards to address businesses operating on Brierley Hill High Street.",
             "action": "To tackle retail crime, we have made several arrests and conducted several out of court disposals on known suspects. Officers have carried out regular patrols in the centre and have created a strong relationship with the Merry Hill Centre security staff and other partners around Brierley Hill and Wordsley. Local action team are perusing and making all efforts to arrest and prosecute high harm offenders.",
-            "date": "2026-10-27T00:00:00",
-            "action_date": "2026-10-27T00:00:00"
+            "date": "2026-11-27T00:00:00",
+            "action_date": null
           },
           {
             "issue": "Businesses and shoppers have told us that they are concerned about shoplifting and business crime in Brierley Hill and Wordsley area",
             "action": "We are continuing to work alongside our partners and local business around Brierley Hill to deter shoplifting offences. This includes close partnership work with security staff and shop workers, targeted patrols by our local officers and crime reduction advice and support. Local action team are actively perusing and arresting repeat offenders and pushing for prosecutions.",
-            "date": "2026-10-27T00:00:00",
-            "action_date": "2026-10-27T00:00:00"
+            "date": "2026-11-27T00:00:00",
+            "action_date": null
           },
           {
             "issue": "Local residents have told us about issues related to anti-social behaviour and off road bikes.",
             "action": "PCSO have been and will continue to conduct speedwatch operations across the local area in order to tackle speeding and improve road safety. There has been regular patrolling in the area to where the bulk of the reports are emerging. the local police is looking to implement the problem solving plan approach to this problem and work with partner agencies including council to carry out operations. We have conducted several drone operations with Dudley council to tackle the increase in offroad bikes causing Anti-Social Behaviour using a drone with thermal imaging and tracking.",
-            "date": "2026-10-27T00:00:00",
-            "action_date": "2026-10-27T00:00:00"
+            "date": "2026-11-27T00:00:00",
+            "action_date": null
           },
           {
             "issue": "Local residents have raised concerns about cars causing ASB on the multi-story carpark of the Merry Hill Centre and Waterfront, which includes speeding.",
             "action": "PCSOS have been patrolling the area more frequently in an effort to identify offenders and deter crime. The efforts are on going and the team is monitoring new reports and taking prompt actions against them.",
-            "date": "2026-10-27T00:00:00",
-            "action_date": "2026-10-27T00:00:00"
-          },
-          {
-            "issue": "Mischief Fortnight approaches as it does every year - period being 23/10/26 through 08/11/26. Around this time every year there is an increase in anti-social behaviour such as fireworks related ASB. There is also an increase in other crime such as burglaries and robberies due to darker nights.",
-            "action": "The local NHT will be looking to increase patrols and targeted activity to disrupt crime and raise awareness.",
-            "date": "2026-10-23T00:00:00",
-            "action_date": "2026-10-27T00:00:00"
+            "date": "2026-11-27T00:00:00",
+            "action_date": null
           }
         ]
       },

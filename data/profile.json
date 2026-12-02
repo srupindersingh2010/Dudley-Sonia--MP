@@ -1,18 +1,18 @@
 {
   "key": "profile",
   "source": "https://www.nomisweb.co.uk/reports/lmp/wpca24/721420430/report.aspx",
-  "retrieved_at": "2026-11-30T19:49:33+00:00",
-  "checked_at": "2026-11-30T19:49:33+00:00",
+  "retrieved_at": "2026-12-02T03:46:55+00:00",
+  "checked_at": "2026-12-02T03:46:55+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
       {
         "title": "Total population estimate",
-        "value": "104,687",
-        "period": "2024",
+        "value": "105,209",
+        "period": "2025",
         "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2014_1.data.csv?geography=721420430&date=latest&gender=0&c_age=200&measures=20100",
-        "summary": "104,687 people · 2024. ONS mid-year population estimate, Dudley constituency on 2024 boundaries."
+        "summary": "105,209 people · 2025. ONS mid-year population estimate, Dudley constituency on 2024 boundaries."
       },
       {
         "title": "Working-age population (16–64)",

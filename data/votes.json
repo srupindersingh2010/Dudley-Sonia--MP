@@ -1,29 +1,128 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-11-30T19:49:33+00:00",
-  "checked_at": "2026-11-30T19:49:33+00:00",
+  "retrieved_at": "2026-12-02T03:46:55+00:00",
+  "checked_at": "2026-12-02T03:46:55+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
       {
-        "title": "Finance Bill: New Clause 1",
+        "title": "Finance Bill Committee: New Clause 24",
+        "date": "2026-12-01T19:17:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2511",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2511,
+        "publication_updated": "2026-12-01T21:58:11"
+      },
+      {
+        "title": "Finance Bill Committee: Amendment 8",
+        "date": "2026-12-01T18:54:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2510",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2510,
+        "publication_updated": "2026-12-01T21:09:58"
+      },
+      {
+        "title": "Finance Bill Committee: Amendment 13",
+        "date": "2026-12-01T18:38:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2509",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2509,
+        "publication_updated": "2026-12-01T19:01:59"
+      },
+      {
+        "title": "Finance Bill Committee: Clause 98 stand part",
+        "date": "2026-12-01T18:23:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2508",
+        "summary": "Aye",
+        "vote": "Aye",
+        "division_id": 2508,
+        "publication_updated": "2026-12-01T18:38:33"
+      },
+      {
+        "title": "Finance Bill Committee: New Clause 8",
+        "date": "2026-12-01T17:25:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2507",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2507,
+        "publication_updated": "2026-12-01T18:03:28"
+      },
+      {
+        "title": "Finance Bill Committee: Clause 83 Stand part",
+        "date": "2026-12-01T15:51:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2506",
+        "summary": "Aye",
+        "vote": "Aye",
+        "division_id": 2506,
+        "publication_updated": "2026-12-01T17:42:20"
+      },
+      {
+        "title": "Heathrow Airport (third runway): 10 Minute Rule Motion",
+        "date": "2026-12-01T14:37:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2505",
+        "summary": "No recorded vote",
+        "vote": "No recorded vote",
+        "division_id": 2505,
+        "publication_updated": "2026-12-01T15:01:37"
+      },
+      {
+        "title": "Finance Bill Committee: Clause 52 stand part ",
+        "date": "2026-11-30T21:20:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2504",
+        "summary": "Aye",
+        "vote": "Aye",
+        "division_id": 2504,
+        "publication_updated": "2026-12-01T16:09:31"
+      },
+      {
+        "title": "Finance Bill Committee: Amendment 17",
+        "date": "2026-11-30T21:06:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2503",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2503,
+        "publication_updated": "2026-12-01T15:23:09"
+      },
+      {
+        "title": "Finance Bill Committee: New Clause 3",
+        "date": "2026-11-30T20:32:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2502",
+        "summary": "No recorded vote",
+        "vote": "No recorded vote",
+        "division_id": 2502,
+        "publication_updated": "2026-12-01T15:22:13"
+      },
+      {
+        "title": "Finance Bill Committee: Clause 7 stand part",
+        "date": "2026-11-30T20:19:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2501",
+        "summary": "No recorded vote",
+        "vote": "No recorded vote",
+        "division_id": 2501,
+        "publication_updated": "2026-12-01T16:43:13"
+      },
+      {
+        "title": "Finance Bill Committee: New Clause 1",
         "date": "2026-11-30T19:12:00",
         "url": "https://votes.parliament.uk/votes/commons/division/2500",
         "summary": "No recorded vote",
         "vote": "No recorded vote",
         "division_id": 2500,
-        "publication_updated": "2026-11-30T19:25:20"
+        "publication_updated": "2026-12-01T16:42:36"
       },
       {
-        "title": "Finance Bill: Clause 3 stand part",
+        "title": "Finance Bill Committee: Clause 3 stand part",
         "date": "2026-11-30T18:58:00",
         "url": "https://votes.parliament.uk/votes/commons/division/2499",
         "summary": "No recorded vote",
         "vote": "No recorded vote",
         "division_id": 2499,
-        "publication_updated": "2026-11-30T19:12:18"
+        "publication_updated": "2026-11-30T20:37:15"
       },
       {
         "title": "Opposition day: Restoration and renewal of the Palace of Westminster",
@@ -132,112 +231,13 @@
         "vote": "Aye",
         "division_id": 2486,
         "publication_updated": "2026-11-18T15:07:05"
-      },
-      {
-        "title": "Immigration and Asylum Bill Report Stage: New Clause 62",
-        "date": "2026-11-17T18:42:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2485",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2485,
-        "publication_updated": "2026-11-24T14:17:42"
-      },
-      {
-        "title": "Immigration and Asylum Bill Report Stage: New Clause 54",
-        "date": "2026-11-17T18:30:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2484",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2484,
-        "publication_updated": "2026-11-18T19:14:40"
-      },
-      {
-        "title": "Immigration and Asylum Bill Report Stage: New Clause 50",
-        "date": "2026-11-17T18:16:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2483",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2483,
-        "publication_updated": "2026-11-19T15:16:39"
-      },
-      {
-        "title": "Immigration and Asylum Bill Report Stage: New Clause 18",
-        "date": "2026-11-17T18:01:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2482",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2482,
-        "publication_updated": "2026-11-23T15:54:37"
-      },
-      {
-        "title": "Visitor Levy (England) Bill Second Reading",
-        "date": "2026-11-16T21:58:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2481",
-        "summary": "Aye",
-        "vote": "Aye",
-        "division_id": 2481,
-        "publication_updated": "2026-11-16T22:23:00"
-      },
-      {
-        "title": "Opposition day: Employers",
-        "date": "2026-11-11T18:59:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2480",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2480,
-        "publication_updated": "2026-11-11T19:16:43"
-      },
-      {
-        "title": "Government Amendment to Opposition day debate on Welfare",
-        "date": "2026-11-11T15:59:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2479",
-        "summary": "Aye",
-        "vote": "Aye",
-        "division_id": 2479,
-        "publication_updated": "2026-11-12T16:34:28"
-      },
-      {
-        "title": "Opposition day: Welfare",
-        "date": "2026-11-11T15:45:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2478",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2478,
-        "publication_updated": "2026-11-11T19:18:27"
-      },
-      {
-        "title": "Railways Bill: Carry-over extension (Motion)",
-        "date": "2026-11-04T14:35:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2476",
-        "summary": "Aye",
-        "vote": "Aye",
-        "division_id": 2476,
-        "publication_updated": "2026-11-10T19:55:09"
-      },
-      {
-        "title": "Sporting Events Bill [Lords] Report: Amendment 8",
-        "date": "2026-11-04T14:01:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2475",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2475,
-        "publication_updated": "2026-11-12T13:49:14"
-      },
-      {
-        "title": "Sporting Events Bill [Lords] Report: Amendment 6",
-        "date": "2026-11-04T13:48:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2474",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2474,
-        "publication_updated": "2026-11-04T14:03:23"
       }
     ],
-    "period_start": "2026-09-01",
-    "period_end": "2026-11-30",
+    "period_start": "2026-09-03",
+    "period_end": "2026-12-02",
     "total_divisions": 25,
-    "recorded_votes": 23,
-    "participation_percent": 92.0,
+    "recorded_votes": 20,
+    "participation_percent": 80.0,
     "note": "Recorded voting participation over the last 90 days: recorded votes (including tellers) divided by all published Commons divisions in that period. This is not a measure of attendance in Parliament. No recorded vote does not establish absence or the reason, and is not automatically an abstention. Read the exact division motion before interpreting a vote."
   }
 }

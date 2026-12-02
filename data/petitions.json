@@ -1,8 +1,8 @@
 {
   "key": "petitions",
   "source": "https://petition.parliament.uk/petitions.json?state=open",
-  "retrieved_at": "2026-11-30T19:49:33+00:00",
-  "checked_at": "2026-11-30T19:49:33+00:00",
+  "retrieved_at": "2026-12-02T03:46:55+00:00",
+  "checked_at": "2026-12-02T03:46:55+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -11,18 +11,18 @@
         "title": "Do not extend the BBC licence fee to streaming services",
         "url": "https://petition.parliament.uk/petitions/769762",
         "date": "2026-12-11",
-        "local_signatures": 1001,
-        "national_signatures": 681406,
-        "summary": "1,001 signatures from Dudley; 681,406 nationally. Closes 2026-12-11.",
+        "local_signatures": 1328,
+        "national_signatures": 918989,
+        "summary": "1,328 signatures from Dudley; 918,989 nationally. Closes 2026-12-11.",
         "ons_code": "E14001204"
       },
       {
         "title": "Reduce the state pension age to 65 for all",
         "url": "https://petition.parliament.uk/petitions/780269",
         "date": "2027-03-16",
-        "local_signatures": 183,
-        "national_signatures": 125582,
-        "summary": "183 signatures from Dudley; 125,582 nationally. Closes 2027-03-16.",
+        "local_signatures": 184,
+        "national_signatures": 126578,
+        "summary": "184 signatures from Dudley; 126,578 nationally. Closes 2027-03-16.",
         "ons_code": "E14001204"
       },
       {
@@ -30,8 +30,8 @@
         "url": "https://petition.parliament.uk/petitions/775267",
         "date": "2027-01-30",
         "local_signatures": 176,
-        "national_signatures": 180921,
-        "summary": "176 signatures from Dudley; 180,921 nationally. Closes 2027-01-30.",
+        "national_signatures": 181310,
+        "summary": "176 signatures from Dudley; 181,310 nationally. Closes 2027-01-30.",
         "ons_code": "E14001204"
       },
       {
@@ -39,8 +39,8 @@
         "url": "https://petition.parliament.uk/petitions/769589",
         "date": "2026-12-08",
         "local_signatures": 168,
-        "national_signatures": 152043,
-        "summary": "168 signatures from Dudley; 152,043 nationally. Closes 2026-12-08.",
+        "national_signatures": 152891,
+        "summary": "168 signatures from Dudley; 152,891 nationally. Closes 2026-12-08.",
         "ons_code": "E14001204"
       },
       {
@@ -48,8 +48,8 @@
         "url": "https://petition.parliament.uk/petitions/773633",
         "date": "2027-01-15",
         "local_signatures": 154,
-        "national_signatures": 93051,
-        "summary": "154 signatures from Dudley; 93,051 nationally. Closes 2027-01-15.",
+        "national_signatures": 94816,
+        "summary": "154 signatures from Dudley; 94,816 nationally. Closes 2027-01-15.",
         "ons_code": "E14001204"
       },
       {
@@ -57,8 +57,8 @@
         "url": "https://petition.parliament.uk/petitions/772026",
         "date": "2027-01-03",
         "local_signatures": 143,
-        "national_signatures": 20890,
-        "summary": "143 signatures from Dudley; 20,890 nationally. Closes 2027-01-03.",
+        "national_signatures": 20896,
+        "summary": "143 signatures from Dudley; 20,896 nationally. Closes 2027-01-03.",
         "ons_code": "E14001204"
       },
       {
@@ -66,8 +66,8 @@
         "url": "https://petition.parliament.uk/petitions/779197",
         "date": "2027-03-14",
         "local_signatures": 103,
-        "national_signatures": 38714,
-        "summary": "103 signatures from Dudley; 38,714 nationally. Closes 2027-03-14.",
+        "national_signatures": 38844,
+        "summary": "103 signatures from Dudley; 38,844 nationally. Closes 2027-03-14.",
         "ons_code": "E14001204"
       },
       {
@@ -75,8 +75,17 @@
         "url": "https://petition.parliament.uk/petitions/769616",
         "date": "2026-12-12",
         "local_signatures": 98,
-        "national_signatures": 56405,
-        "summary": "98 signatures from Dudley; 56,405 nationally. Closes 2026-12-12.",
+        "national_signatures": 56543,
+        "summary": "98 signatures from Dudley; 56,543 nationally. Closes 2026-12-12.",
+        "ons_code": "E14001204"
+      },
+      {
+        "title": "Make catapult attacks against animals a standalone criminal offence",
+        "url": "https://petition.parliament.uk/petitions/777710",
+        "date": "2027-02-20",
+        "local_signatures": 90,
+        "national_signatures": 86499,
+        "summary": "90 signatures from Dudley; 86,499 nationally. Closes 2027-02-20.",
         "ons_code": "E14001204"
       },
       {
@@ -84,23 +93,14 @@
         "url": "https://petition.parliament.uk/petitions/783423",
         "date": "2027-04-21",
         "local_signatures": 89,
-        "national_signatures": 54918,
-        "summary": "89 signatures from Dudley; 54,918 nationally. Closes 2027-04-21.",
-        "ons_code": "E14001204"
-      },
-      {
-        "title": "Make catapult attacks against animals a standalone criminal offence",
-        "url": "https://petition.parliament.uk/petitions/777710",
-        "date": "2027-02-20",
-        "local_signatures": 87,
-        "national_signatures": 84628,
-        "summary": "87 signatures from Dudley; 84,628 nationally. Closes 2027-02-20.",
+        "national_signatures": 56322,
+        "summary": "89 signatures from Dudley; 56,322 nationally. Closes 2027-04-21.",
         "ons_code": "E14001204"
       }
     ],
-    "candidate_count": 2181,
+    "candidate_count": 2178,
     "examined_count": 976,
-    "detail_requests": 599,
+    "detail_requests": 611,
     "note": "Open petitions ranked by signatures recorded in Dudley (ONS E14001204), not national totals. All open-petition listing pages checked; candidates eliminated only when national signatures are below the local top-ten cutoff. Live counts can change during collection. Petition signatures are not an opinion poll."
   }
 }
