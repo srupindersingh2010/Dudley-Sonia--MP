@@ -1,12 +1,30 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-02T03:46:55+00:00",
-  "checked_at": "2026-12-02T03:46:55+00:00",
+  "retrieved_at": "2026-12-03T08:27:41+00:00",
+  "checked_at": "2026-12-03T08:27:41+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Opposition day: Maternity services",
+        "date": "2026-12-02T18:55:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2515",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2515,
+        "publication_updated": "2026-12-02T19:17:19"
+      },
+      {
+        "title": "Opposition day: UK-EU cooperation and Income Tax policy",
+        "date": "2026-12-02T15:57:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2514",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2514,
+        "publication_updated": "2026-12-02T16:14:22"
+      },
       {
         "title": "Finance Bill Committee: New Clause 24",
         "date": "2026-12-01T19:17:00",
@@ -41,7 +59,7 @@
         "summary": "Aye",
         "vote": "Aye",
         "division_id": 2508,
-        "publication_updated": "2026-12-01T18:38:33"
+        "publication_updated": "2026-12-02T17:25:01"
       },
       {
         "title": "Finance Bill Committee: New Clause 8",
@@ -213,28 +231,10 @@
         "vote": "No",
         "division_id": 2488,
         "publication_updated": "2026-11-18T17:26:21"
-      },
-      {
-        "title": "Draft Employment Rights Act 2025 (Unfair Dismissal) (Removal of Limit on  Compensation) (Consequential Amendments) Regulations 2026",
-        "date": "2026-11-18T00:00:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2487",
-        "summary": "Aye",
-        "vote": "Aye",
-        "division_id": 2487,
-        "publication_updated": "2026-11-18T15:26:42"
-      },
-      {
-        "title": "Immigration and Asylum Bill: Third Reading",
-        "date": "2026-11-17T19:00:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2486",
-        "summary": "Aye",
-        "vote": "Aye",
-        "division_id": 2486,
-        "publication_updated": "2026-11-18T15:07:05"
       }
     ],
-    "period_start": "2026-09-03",
-    "period_end": "2026-12-02",
+    "period_start": "2026-09-04",
+    "period_end": "2026-12-03",
     "total_divisions": 25,
     "recorded_votes": 20,
     "participation_percent": 80.0,

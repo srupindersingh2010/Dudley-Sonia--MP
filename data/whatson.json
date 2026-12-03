@@ -1,8 +1,8 @@
 {
   "key": "whatson",
   "source": "https://whatson.parliament.uk/",
-  "retrieved_at": "2026-12-02T03:46:55+00:00",
-  "checked_at": "2026-12-02T03:46:55+00:00",
+  "retrieved_at": "2026-12-03T08:27:41+00:00",
+  "checked_at": "2026-12-03T08:27:41+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -74,7 +74,7 @@
         "title": "National Policy Statement for Data Centres Committee",
         "date": "2026-11-30T16:30",
         "url": "https://committees.parliament.uk/event/28937",
-        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House",
+        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; Scrutiny of the draft National Policy Statement on Data Centres",
         "cancelled": false
       },
       {
@@ -337,16 +337,16 @@
         "cancelled": false
       },
       {
-        "title": "Opposition Day (Eighth Allotted Day). Debate on a Motion in the name of the Liberal Democrats. Subject to be announced ",
+        "title": "UK-EU cooperation and Income Tax policy",
         "date": "2026-12-02",
         "url": "https://whatson.parliament.uk/event/cal57297",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "If necessary, consideration of a Lords Message ",
+        "title": "Maternity services",
         "date": "2026-12-02",
-        "url": "https://whatson.parliament.uk/event/cal57298",
+        "url": "https://whatson.parliament.uk/event/cal57454",
         "summary": "Main Chamber",
         "cancelled": false
       },
@@ -655,20 +655,6 @@
         "title": "Public Procurement (British Goods and Services) Bill: Second Reading",
         "date": "2026-12-04",
         "url": "https://whatson.parliament.uk/event/cal56683",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Early Release of Prisoners (Restriction) Bill: Second Reading",
-        "date": "2026-12-04",
-        "url": "https://whatson.parliament.uk/event/cal56492",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Environmental Impact Assessment (Downstream Emissions) Bill: Second Reading",
-        "date": "2026-12-04",
-        "url": "https://whatson.parliament.uk/event/cal56525",
         "summary": "Main Chamber",
         "cancelled": false
       },

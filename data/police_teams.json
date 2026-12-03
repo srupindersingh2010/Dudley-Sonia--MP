@@ -1,8 +1,8 @@
 {
   "key": "police_teams",
   "source": "https://data.police.uk/docs/method/neighbourhoods/",
-  "retrieved_at": "2026-12-02T03:46:55+00:00",
-  "checked_at": "2026-12-02T03:46:55+00:00",
+  "retrieved_at": "2026-12-03T08:27:41+00:00",
+  "checked_at": "2026-12-03T08:27:41+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -51,28 +51,28 @@
         ],
         "priorities": [
           {
-            "issue": "SEDGLEY: We are continuing to receive reports of Anti-Social Behaviour (ASB) around the Sedgley area, which involves small groups of youths causing a general nuisance to members of the public.  We have also had a number of reports of off-road bikes causing issues for pedestrians and road users. There have been a small number of reports of shoplifting around the town centre. Sporadic reports are being received regarding drug dealing in the local area.",
-            "action": "We have been tackling Anti-Social Behaviour (ASB) in and around the High Street. We also have the support of other teams, providing support for patrols when we are on rest days.  We will continue to take a proactive stance towards the ASB issues. We will endeavour to include all hotspots in our patrol strategies to deter any ongoing issues.  We are aware that the Halloween period, paired with darker evenings are approaching, and we will be responding to any issues that are brought to our attention. Patrols will take place around licenced premises to make sure rules are being adhered to in the run up to the festive period.",
-            "date": "2026-11-05T00:00:00",
-            "action_date": "2026-11-05T00:00:00"
+            "issue": "SEDGLEY: We are receiving sporadic reports of Anti-Social Behaviour (ASB) around the Sedgley area, which involves small groups of youths causing a general nuisance to members of the public.  We have also had a number of reports of off-road bikes causing issues for pedestrians and road users. There have been a small number of reports of shoplifting around the town centre. We have received a few reports regarding drug dealing in the local area.",
+            "action": "We have been tackling Anti-Social Behaviour (ASB) in and around the High Street. We also have the support of other teams, providing support for patrols when we are on rest days.  We will continue to take a proactive stance towards the ASB issues. We will endeavour to include all hotspots in our patrol strategies to deter any ongoing issues. Dudley North Neighbourhood Team will be focusing patrols around the town centre area, and the licenced premises to make sure rules are being adhered to in the run up to the festive period. We will also be showing a high viz presence at any upcoming events, to ensure everyone can enjoy the festivities without encountering any issues, or ASB.  Any problems reported to us will be dealt with accordingly.",
+            "date": "2026-12-02T00:00:00",
+            "action_date": "2026-12-02T00:00:00"
           },
           {
             "issue": "UPPER GORNAL & WOODSETTON: There have been reports of youths causing Anti-Social Behaviour, and possible drug dealing in various parts of the Upper Gornal and Woodsetton ward. ASB is also being reported to us on the precinct area in Upper Gornal. Off-road bikes have also been brought to our attention again within the local area. There has also been an increase in reports of shoplifting in the local shops.",
-            "action": "Targeted patrols will continue in our hotspot areas in order to deter youths hanging around and causing ASB issues.  We have been actively engaging with any youths seen out and about, and educating them to the issues that they are causing.  Patrols will be continuing around the precinct area in order to alleviate any issues and to help us identify any individuals who may be causing a problem. Increased patrols will be taking place around the local shops to prevent further shoplifting offences.  A number of offenders have recently been arrested due to the Dudley North Neighbourhood Team taking a proactive stance against this issue. All hotspots for any emerging issues will be included in our patrol strategies accordingly.  We are aware that the Halloween period, paired with darker evenings are approaching, and we will be responding to any issues that are brought to our attention.",
-            "date": "2026-11-05T00:00:00",
-            "action_date": "2026-11-05T00:00:00"
+            "action": "Targeted patrols will continue in our hotspot areas in order to deter youths hanging around and causing ASB issues.  We have been actively engaging with any youths seen out and about, and educating them to the issues that they are causing.  Patrols will be continuing around the precinct area in order to alleviate any issues and to help us identify any individuals who may be causing a problem. Increased patrols will be taking place around the local shops to prevent further shoplifting offences.  A number of offenders have recently been arrested due to the Dudley North Neighbourhood Team taking a proactive stance against this issue. All hotspots for any emerging issues will be included in our patrol strategies accordingly. With the festive season now approaching, the Dudley North Team will be out and about showing a high viz presence around shopping areas and at any upcoming events, to ensure everyone can enjoy the festivities without encountering any issues, or ASB.  Any problems reported to us will be dealt with accordingly.",
+            "date": "2026-12-02T00:00:00",
+            "action_date": "2026-12-02T00:00:00"
           },
           {
-            "issue": "COSELEY: We are still receiving numerous reports about off-road bikes, which are causing Anti-Social Behaviour, and being a general nuisance for pedestrians and road users.  They are causing issues around the open spaces including Jubilee  Park and Clayton Park. There have also been reports of drug use/dealing around Roseville, and Jubilee Park.",
-            "action": "An increase in reports of Anti-Social Behaviour (ASB) has lead to increased patrols around the Coseley area in order to monitor locations and move on anyone suspected to be causing ASB.  Our presence will hopefully help to deter future problems.  Officers are engaging with any youths that are seen out and about, and educating them about the issues that they are causing. We will hopefully be involved in some joint working along side the DMBC ASB team to identify any offenders, and identify locations where off-road bikes are being stored or coming from. As always, the Neighbourhood Team will include any emerging hotspot areas in their patrol strategies to build intelligence, and deter ongoing issues.  We are aware that the Halloween period, paired with darker evenings are approaching, and we will be responding to any issues that are brought to our attention accordingly.",
-            "date": "2026-11-05T00:00:00",
-            "action_date": "2026-11-05T00:00:00"
+            "issue": "COSELEY: We are still receiving reports about off-road bikes, which are causing Anti-Social Behaviour, and being a general nuisance for pedestrians and road users.  They are causing issues around the open spaces including Jubilee  Park. There have also been reports of drug use/dealing around the Roseville area, and Jubilee Park.",
+            "action": "An increase in reports of Anti-Social Behaviour (ASB) has lead to increased patrols around the Coseley area in order to monitor locations and move on anyone suspected to be causing ASB.  Our presence will hopefully help to deter future problems.  Officers are engaging with any youths that are seen out and about, and educating them about the issues that they are causing. We will hopefully be involved in some joint working along side the DMBC ASB team to identify any offenders, and identify locations where off-road bikes are being stored or coming from. As always, the Neighbourhood Team will include any emerging hotspot areas in their patrol strategies to build intelligence, and deter ongoing issues. With the festive season now approaching, the Dudley North Team will be showing a high viz presence at any upcoming events, to ensure everyone can enjoy the festivities without encountering any issues, or ASB.  Any problems reported to us will be dealt with accordingly.",
+            "date": "2026-12-02T00:00:00",
+            "action_date": "2026-12-02T00:00:00"
           },
           {
-            "issue": "LOWER GORNAL: We are still receiving numerous reports of Anti-Social Behaviour (ASB) in the Lower Gornal area, and this includes off-road bikes causing issues on the local park. There have also been an increased number of reports of shoplifting. We are still receiving reports regarding school parking, which is causing obstructions for other road users, and also speeding vehicles around various school sites.",
-            "action": "We are still focusing on increasing patrols to help reduce the ASB issues in the area.  We are actively engaging with any youths that we see out and about, and educating them about the problems that they are causing for the general public. Patrols are taking place around the local shops in order to prevent further shoplifting offences.  A number of shop lifting offenders have been arrested recently as a result of the Dudley North Neighbourhood Team being proactive in the area. We are working with the parking enforcement team to enable a joint approach to the ongoing school parking issue. The Dudley North Neighbourhood Team will work to include any emerging hotspots in our patrol strategies to prevent ongoing issues.  We are aware that the Halloween period, paired with darker evenings are approaching, and we will be responding to any issues that are brought to our attention.",
-            "date": "2026-11-05T00:00:00",
-            "action_date": "2026-11-05T00:00:00"
+            "issue": "LOWER GORNAL: We are still receiving numerous reports of Anti-Social Behaviour (ASB) in the Lower Gornal area, and this includes off-road bikes causing issues on the local park. There have also been an increased number of reports of shoplifting.",
+            "action": "We are still focusing on increasing patrols to help reduce the ASB issues in the area.  We are actively engaging with any youths that we see out and about, and educating them about the problems that they are causing for the general public. Patrols are taking place around the local shops in order to prevent further shoplifting offences.  A number of shop lifting offenders have been arrested recently as a result of the Dudley North Neighbourhood Team being proactive in the area. The Dudley North Neighbourhood Team will work to include any emerging hotspots in our patrol strategies to prevent ongoing issues. With the festive season now approaching, the Dudley North Team will be showing a high viz presence at any upcoming events, to ensure everyone can enjoy the festivities without encountering any issues, or ASB.  Any problems reported to us will be dealt with accordingly.",
+            "date": "2026-12-02T00:00:00",
+            "action_date": "2026-12-02T00:00:00"
           }
         ]
       },
@@ -126,25 +126,25 @@
           {
             "issue": "Local business’s in the Merry Hill Centre, Brierley Hill High Street and Wordsley have told us that they are concerned with the level of shop theft. Although we have seen an increase in positive results and action. Thefts from shops will still remain a priority especially coming to the summer holiday period. We are working in partnership with Dudley Trading Standards to address businesses operating on Brierley Hill High Street.",
             "action": "To tackle retail crime, we have made several arrests and conducted several out of court disposals on known suspects. Officers have carried out regular patrols in the centre and have created a strong relationship with the Merry Hill Centre security staff and other partners around Brierley Hill and Wordsley. Local action team are perusing and making all efforts to arrest and prosecute high harm offenders.",
-            "date": "2026-11-27T00:00:00",
+            "date": "2026-12-02T00:00:00",
             "action_date": null
           },
           {
             "issue": "Businesses and shoppers have told us that they are concerned about shoplifting and business crime in Brierley Hill and Wordsley area",
             "action": "We are continuing to work alongside our partners and local business around Brierley Hill to deter shoplifting offences. This includes close partnership work with security staff and shop workers, targeted patrols by our local officers and crime reduction advice and support. Local action team are actively perusing and arresting repeat offenders and pushing for prosecutions.",
-            "date": "2026-11-27T00:00:00",
+            "date": "2026-12-02T00:00:00",
             "action_date": null
           },
           {
             "issue": "Local residents have told us about issues related to anti-social behaviour and off road bikes.",
             "action": "PCSO have been and will continue to conduct speedwatch operations across the local area in order to tackle speeding and improve road safety. There has been regular patrolling in the area to where the bulk of the reports are emerging. the local police is looking to implement the problem solving plan approach to this problem and work with partner agencies including council to carry out operations. We have conducted several drone operations with Dudley council to tackle the increase in offroad bikes causing Anti-Social Behaviour using a drone with thermal imaging and tracking.",
-            "date": "2026-11-27T00:00:00",
+            "date": "2026-12-02T00:00:00",
             "action_date": null
           },
           {
             "issue": "Local residents have raised concerns about cars causing ASB on the multi-story carpark of the Merry Hill Centre and Waterfront, which includes speeding.",
             "action": "PCSOS have been patrolling the area more frequently in an effort to identify offenders and deter crime. The efforts are on going and the team is monitoring new reports and taking prompt actions against them.",
-            "date": "2026-11-27T00:00:00",
+            "date": "2026-12-02T00:00:00",
             "action_date": null
           }
         ]
@@ -191,32 +191,26 @@
           {
             "issue": "Retail crime and Repeat Offending We will continue to tackle retail crime across Kingswinford and Pensnett, with particular focus on identifying repeat offenders and supporting businesses affected by shop theft.  Our officers will work closely with local retailers, carry out targeted patrols and use information gathered to identify those responsible.  We will take positive action where offences are identified and continue working with businesses to prevent further offending.",
             "action": "The neighbourhood officers will carry out targeted patrols in retail areas and work closely with local businesses to identify repeat offenders and emerging crime patterns.  We will use information provided by retailers and the wider community to support investigations, identify those responsible and take positive action where offences are identified.  We will work with partner agencies to explore opportunities to prevent further offending.",
-            "date": "2026-11-01T00:00:00",
-            "action_date": "2026-11-01T00:00:00"
+            "date": "2026-12-01T00:00:00",
+            "action_date": "2026-12-01T00:00:00"
           },
           {
             "issue": "ASB – E-bikes, E-Scooters and Off- Road Bikes We recognise the concerns raised by residents regarding the nuisance and dangerous use of e-bikes, e-scooters and off-road bikes across our neighbourhoods.  During November, our officers will focus on identifying those responsible, carving out targeted patrols and gathering intelligence to support enforcement activity.  We will continue working with partner agencies to address repeat locations and take appropriate action against those putting others at risk.",
             "action": "Neighbourhood officers will conduct targeted patrols at identified hotspot locations and gather intelligence relating to individuals involved in dangerous or anti-social use of these vehicles.  We will work with specialist policing teams and partner agencies to identify offenders, disrupt nuisance activity and use available enforcement powers, including vehicle seizure where appropriate.  Community reports will help us identify repeat locations and direct our resources effectively.",
-            "date": "2026-11-01T00:00:00",
-            "action_date": "2026-11-01T00:00:00"
+            "date": "2026-12-01T00:00:00",
+            "action_date": "2026-12-01T00:00:00"
           },
           {
             "issue": "Burglary and Vehicle Crime Prevention With the darker evenings now upon us, our neighbourhood teams will be focusing on preventing burglary and theft from motor vehicles across our wards.  Officers/PCSOs will carry out visible patrols in areas of concern, provide crime prevention advice and work with residents to identify suspicious activity.  We encourage our communities to report concerns so we can respond to emerging issues and target our patrols effectively.",
             "action": "Neighbourhood officers will increase their focus on residential areas and locations where burglary and vehicle crime concerns have been identified.  Officers will carry out intelligence led patrols, engage with residents and provide practical crime prevention advice.  We will work with colleagues across the force to identify emerging patterns of offending and target individuals suspected of being involved in these offences.",
-            "date": "2026-11-01T00:00:00",
-            "action_date": "2026-11-01T00:00:00"
-          },
-          {
-            "issue": "ASB Halloween and darker nights. As the darker nights draw in and Halloween approaches, the team will be focusing on the areas that we know ASB and nuisance can increase at this time of the year. Our PCs and PCSOs will be out and about, carrying out visible patrols and paying particular attention to our known hotspot areas.  We will also be working with local partners and using the information we receive from residents to make sure we are in the right places at the right time.",
-            "action": "Halloween is meant to be fun, and we certainly do not want to spoil that.  However, what might seem like harmless mischief to one person can be frightening and intimidating to someone else, particularly our older and more vulnerable residents. We will be keeping an eye out for issues such as criminal damage; fireworks being used irresponsibly and groups causing ASB. Please remember there is a difference between a bit of spooky fun and behaviour that causes problems for somebody else.",
-            "date": "2026-11-01T00:00:00",
-            "action_date": "2026-11-05T00:00:00"
+            "date": "2026-12-01T00:00:00",
+            "action_date": "2026-12-01T00:00:00"
           },
           {
             "issue": "Road Safety and Inconsiderate Parking Road safety and inconsiderate parking continue to be concerns raised by our communities, particularly around schools, residential streets and busy junctions.  During November, our officers will focus on locations where obstructive parking and poor driving behaviour create risks for pedestrians and other road users.  We will work alongside local authority partners, engage with motorists and take enforcement action where appropriate to improve safety for everyone",
             "action": "Officers will undertake patrols at locations where road safety and parking concerns have been raised, particularly around schools and residential streets. We will engage with motorists regarding inconsiderate and obstructive parking and work alongside Dudley Council and relevant enforcement teams to address persistent problems.  Where offences fall within police powers, appropriate enforcement action will be considered, with a focus on improving safety for pedestrians and other road users.",
-            "date": "2026-11-01T00:00:00",
-            "action_date": "2026-11-01T00:00:00"
+            "date": "2026-12-01T00:00:00",
+            "action_date": "2026-12-01T00:00:00"
           }
         ]
       },
