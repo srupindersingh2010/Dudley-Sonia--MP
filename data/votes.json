@@ -1,12 +1,30 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-03T08:27:41+00:00",
-  "checked_at": "2026-12-03T08:27:41+00:00",
+  "retrieved_at": "2026-12-04T15:30:57+00:00",
+  "checked_at": "2026-12-04T15:30:57+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Energy Independence Bill: Second Reading",
+        "date": "2026-12-03T17:09:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2517",
+        "summary": "Aye",
+        "vote": "Aye",
+        "division_id": 2517,
+        "publication_updated": "2026-12-03T17:47:08"
+      },
+      {
+        "title": "Energy Independence Bill: Reasoned Amendment to Second Reading",
+        "date": "2026-12-03T16:56:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2516",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2516,
+        "publication_updated": "2026-12-03T17:14:09"
+      },
       {
         "title": "Opposition day: Maternity services",
         "date": "2026-12-02T18:55:00",
@@ -41,7 +59,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2510,
-        "publication_updated": "2026-12-01T21:09:58"
+        "publication_updated": "2026-12-03T12:41:45"
       },
       {
         "title": "Finance Bill Committee: Amendment 13",
@@ -50,7 +68,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2509,
-        "publication_updated": "2026-12-01T19:01:59"
+        "publication_updated": "2026-12-03T12:25:51"
       },
       {
         "title": "Finance Bill Committee: Clause 98 stand part",
@@ -59,7 +77,7 @@
         "summary": "Aye",
         "vote": "Aye",
         "division_id": 2508,
-        "publication_updated": "2026-12-02T17:25:01"
+        "publication_updated": "2026-12-03T12:25:09"
       },
       {
         "title": "Finance Bill Committee: New Clause 8",
@@ -77,7 +95,7 @@
         "summary": "Aye",
         "vote": "Aye",
         "division_id": 2506,
-        "publication_updated": "2026-12-01T17:42:20"
+        "publication_updated": "2026-12-03T12:24:27"
       },
       {
         "title": "Heathrow Airport (third runway): 10 Minute Rule Motion",
@@ -131,7 +149,7 @@
         "summary": "No recorded vote",
         "vote": "No recorded vote",
         "division_id": 2500,
-        "publication_updated": "2026-12-01T16:42:36"
+        "publication_updated": "2026-12-03T18:53:20"
       },
       {
         "title": "Finance Bill Committee: Clause 3 stand part",
@@ -213,28 +231,10 @@
         "vote": "Aye",
         "division_id": 2490,
         "publication_updated": "2026-11-18T19:24:05"
-      },
-      {
-        "title": "Opposition Day: Rosebank oilfield: Opposition motion",
-        "date": "2026-11-18T18:58:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2489",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2489,
-        "publication_updated": "2026-11-18T19:14:33"
-      },
-      {
-        "title": "Opposition day: UK-EU relations",
-        "date": "2026-11-18T17:00:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2488",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2488,
-        "publication_updated": "2026-11-18T17:26:21"
       }
     ],
-    "period_start": "2026-09-04",
-    "period_end": "2026-12-03",
+    "period_start": "2026-09-05",
+    "period_end": "2026-12-04",
     "total_divisions": 25,
     "recorded_votes": 20,
     "participation_percent": 80.0,

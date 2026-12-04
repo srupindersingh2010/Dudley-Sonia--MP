@@ -1,12 +1,22 @@
 {
   "key": "speeches",
   "source": "https://hansard.parliament.uk/search/Contributions?memberId=5274",
-  "retrieved_at": "2026-12-03T08:27:41+00:00",
-  "checked_at": "2026-12-03T08:27:41+00:00",
+  "retrieved_at": "2026-12-04T15:30:57+00:00",
+  "checked_at": "2026-12-04T15:30:57+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Business of the House",
+        "date": "2026-12-03",
+        "url": "https://hansard.parliament.uk/Commons/2026-12-03/debates/C790094E-9D38-421A-8534-4B2C47176072/BusinessOfTheHouse#contribution-5117F773-8BFB-43A1-A8A1-4089F0FC966C",
+        "summary": "I welcome the eco-representative students from Beacon Hill academy who are in the Gallery today—Faith, Serenity, Florrie, Oliver, Elizabeth and Kate—as well as their teacher Mrs Perkins and their brilliant principal, Mr Sukhjot Dhami. They have raised concerns about the extra costs of sustainable items such as stationery when trying to make their classrooms greener. Will the Leader of the House agree to a debate on greener choices at school, to help inspire the next generation of environmentalists?",
+        "section": "Commons Chamber",
+        "member_id": 5274,
+        "id": "5117F773-8BFB-43A1-A8A1-4089F0FC966C",
+        "quote": true
+      },
       {
         "title": "Curriculum and Assessment Reform",
         "date": "2026-11-30",
@@ -196,19 +206,9 @@
         "member_id": 5274,
         "id": "E1A70875-86DD-4BED-AA0D-EED68D1FFBEA",
         "quote": true
-      },
-      {
-        "title": "High Street Regeneration: Dudley",
-        "date": "2026-11-02",
-        "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/5AF7B8C9-505C-48C2-BEC7-BAAD1E2DD67A/HighStreetRegenerationDudley#contribution-380276DF-62D1-41F9-B154-09B4FA142EF7",
-        "summary": "10. What steps she is taking to help regenerate Dudley high street.",
-        "section": "Commons Chamber",
-        "member_id": 5274,
-        "id": "380276DF-62D1-41F9-B154-09B4FA142EF7",
-        "quote": true
       }
     ],
-    "total": 217,
+    "total": 218,
     "note": "Latest 20 spoken contributions, including oral questions and interventions. Extracts are Sonia Kumar’s words in the official record, not site commentary. Follow the source link for the full debate and context."
   }
 }

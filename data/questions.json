@@ -1,12 +1,21 @@
 {
   "key": "questions",
   "source": "https://questions-statements.parliament.uk/written-questions",
-  "retrieved_at": "2026-12-03T08:27:41+00:00",
-  "checked_at": "2026-12-03T08:27:41+00:00",
+  "retrieved_at": "2026-12-04T15:30:57+00:00",
+  "checked_at": "2026-12-04T15:30:57+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Recycling: Offices",
+        "date": "2026-11-26T00:00:00",
+        "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/902394",
+        "summary": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking with Cabinet colleagues to help ensure the provision of recyclable alternatives in office settings.",
+        "answer": "This Government is committed to transitioning towards a circular economy where resources are kept in use for longer and waste is designed out. Defra is reviewing and updating the Government Buying Standards which promote recycled and recyclable products a...",
+        "answered": "2026-12-03T00:00:00",
+        "department": "Department for Environment, Food and Rural Affairs"
+      },
       {
         "title": "Domestic Abuse: Older People",
         "date": "2026-06-18T00:00:00",

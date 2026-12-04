@@ -1,8 +1,8 @@
 {
   "key": "whatson",
   "source": "https://whatson.parliament.uk/",
-  "retrieved_at": "2026-12-03T08:27:41+00:00",
-  "checked_at": "2026-12-03T08:27:41+00:00",
+  "retrieved_at": "2026-12-04T15:30:57+00:00",
+  "checked_at": "2026-12-04T15:30:57+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -74,7 +74,7 @@
         "title": "National Policy Statement for Data Centres Committee",
         "date": "2026-11-30T16:30",
         "url": "https://committees.parliament.uk/event/28937",
-        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; Scrutiny of the draft National Policy Statement on Data Centres",
+        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; Scrutiny of the draft National Policy Statement for Data Centres",
         "cancelled": false
       },
       {
@@ -512,6 +512,13 @@
         "cancelled": false
       },
       {
+        "title": "NESO Update",
+        "date": "2026-12-03",
+        "url": "https://whatson.parliament.uk/event/cal57462",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
         "title": "The Energy Independence Bill: Second Reading",
         "date": "2026-12-03",
         "url": "https://whatson.parliament.uk/event/cal57407",
@@ -617,13 +624,6 @@
         "cancelled": false
       },
       {
-        "title": "Heritage Trees Bill: Second Reading",
-        "date": "2026-12-04",
-        "url": "https://whatson.parliament.uk/event/cal56018",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
         "title": "National Police Chiefs’ Council (Guidance) Bill: Second Reading",
         "date": "2026-12-04",
         "url": "https://whatson.parliament.uk/event/cal56019",
@@ -652,23 +652,9 @@
         "cancelled": false
       },
       {
-        "title": "Public Procurement (British Goods and Services) Bill: Second Reading",
-        "date": "2026-12-04",
-        "url": "https://whatson.parliament.uk/event/cal56683",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
         "title": "Utilities and Services Bill: Second Reading",
         "date": "2026-12-04",
         "url": "https://whatson.parliament.uk/event/cal56619",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Gaza (Independent Public Inquiry) Bill: Second Reading",
-        "date": "2026-12-04",
-        "url": "https://whatson.parliament.uk/event/cal56684",
         "summary": "Main Chamber",
         "cancelled": false
       },
