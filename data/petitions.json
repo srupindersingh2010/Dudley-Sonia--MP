@@ -1,8 +1,8 @@
 {
   "key": "petitions",
   "source": "https://petition.parliament.uk/petitions.json?state=open",
-  "retrieved_at": "2026-12-04T15:30:57+00:00",
-  "checked_at": "2026-12-04T15:30:57+00:00",
+  "retrieved_at": "2026-12-05T15:59:48+00:00",
+  "checked_at": "2026-12-05T15:59:48+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -11,9 +11,9 @@
         "title": "Do not extend the BBC licence fee to streaming services",
         "url": "https://petition.parliament.uk/petitions/769762",
         "date": "2026-12-11",
-        "local_signatures": 1686,
-        "national_signatures": 1141421,
-        "summary": "1,686 signatures from Dudley; 1,141,421 nationally. Closes 2026-12-11.",
+        "local_signatures": 1713,
+        "national_signatures": 1162043,
+        "summary": "1,713 signatures from Dudley; 1,162,043 nationally. Closes 2026-12-11.",
         "ons_code": "E14001204"
       },
       {
@@ -21,8 +21,8 @@
         "url": "https://petition.parliament.uk/petitions/780269",
         "date": "2027-03-16",
         "local_signatures": 185,
-        "national_signatures": 127617,
-        "summary": "185 signatures from Dudley; 127,617 nationally. Closes 2027-03-16.",
+        "national_signatures": 127808,
+        "summary": "185 signatures from Dudley; 127,808 nationally. Closes 2027-03-16.",
         "ons_code": "E14001204"
       },
       {
@@ -30,17 +30,17 @@
         "url": "https://petition.parliament.uk/petitions/775267",
         "date": "2027-01-30",
         "local_signatures": 177,
-        "national_signatures": 181815,
-        "summary": "177 signatures from Dudley; 181,815 nationally. Closes 2027-01-30.",
+        "national_signatures": 181933,
+        "summary": "177 signatures from Dudley; 181,933 nationally. Closes 2027-01-30.",
         "ons_code": "E14001204"
       },
       {
         "title": "End the mandatory fortification of white flour with folic acid immediately",
         "url": "https://petition.parliament.uk/petitions/769589",
         "date": "2026-12-08",
-        "local_signatures": 169,
-        "national_signatures": 154336,
-        "summary": "169 signatures from Dudley; 154,336 nationally. Closes 2026-12-08.",
+        "local_signatures": 171,
+        "national_signatures": 154766,
+        "summary": "171 signatures from Dudley; 154,766 nationally. Closes 2026-12-08.",
         "ons_code": "E14001204"
       },
       {
@@ -48,8 +48,8 @@
         "url": "https://petition.parliament.uk/petitions/773633",
         "date": "2027-01-15",
         "local_signatures": 160,
-        "national_signatures": 97175,
-        "summary": "160 signatures from Dudley; 97,175 nationally. Closes 2027-01-15.",
+        "national_signatures": 97422,
+        "summary": "160 signatures from Dudley; 97,422 nationally. Closes 2027-01-15.",
         "ons_code": "E14001204"
       },
       {
@@ -62,21 +62,21 @@
         "ons_code": "E14001204"
       },
       {
+        "title": "End the religious slaughter exemption and require irreversible stunning",
+        "url": "https://petition.parliament.uk/petitions/783423",
+        "date": "2027-04-21",
+        "local_signatures": 105,
+        "national_signatures": 64642,
+        "summary": "105 signatures from Dudley; 64,642 nationally. Closes 2027-04-21.",
+        "ons_code": "E14001204"
+      },
+      {
         "title": "Mandate low noise fireworks, drone & laser displays instead of normal fireworks",
         "url": "https://petition.parliament.uk/petitions/779197",
         "date": "2027-03-14",
         "local_signatures": 103,
-        "national_signatures": 39242,
-        "summary": "103 signatures from Dudley; 39,242 nationally. Closes 2027-03-14.",
-        "ons_code": "E14001204"
-      },
-      {
-        "title": "End the religious slaughter exemption and require irreversible stunning",
-        "url": "https://petition.parliament.uk/petitions/783423",
-        "date": "2027-04-21",
-        "local_signatures": 102,
-        "national_signatures": 62139,
-        "summary": "102 signatures from Dudley; 62,139 nationally. Closes 2027-04-21.",
+        "national_signatures": 39280,
+        "summary": "103 signatures from Dudley; 39,280 nationally. Closes 2027-03-14.",
         "ons_code": "E14001204"
       },
       {
@@ -84,8 +84,8 @@
         "url": "https://petition.parliament.uk/petitions/769616",
         "date": "2026-12-12",
         "local_signatures": 98,
-        "national_signatures": 56694,
-        "summary": "98 signatures from Dudley; 56,694 nationally. Closes 2026-12-12.",
+        "national_signatures": 56729,
+        "summary": "98 signatures from Dudley; 56,729 nationally. Closes 2026-12-12.",
         "ons_code": "E14001204"
       },
       {
@@ -93,14 +93,14 @@
         "url": "https://petition.parliament.uk/petitions/777710",
         "date": "2027-02-20",
         "local_signatures": 91,
-        "national_signatures": 88467,
-        "summary": "91 signatures from Dudley; 88,467 nationally. Closes 2027-02-20.",
+        "national_signatures": 88774,
+        "summary": "91 signatures from Dudley; 88,774 nationally. Closes 2027-02-20.",
         "ons_code": "E14001204"
       }
     ],
-    "candidate_count": 2205,
+    "candidate_count": 2204,
     "examined_count": 976,
-    "detail_requests": 653,
+    "detail_requests": 473,
     "note": "Open petitions ranked by signatures recorded in Dudley (ONS E14001204), not national totals. All open-petition listing pages checked; candidates eliminated only when national signatures are below the local top-ten cutoff. Live counts can change during collection. Petition signatures are not an opinion poll."
   }
 }

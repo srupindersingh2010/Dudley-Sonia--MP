@@ -1,8 +1,8 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-04T15:30:57+00:00",
-  "checked_at": "2026-12-04T15:30:57+00:00",
+  "retrieved_at": "2026-12-05T15:59:48+00:00",
+  "checked_at": "2026-12-05T15:59:48+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -41,7 +41,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2514,
-        "publication_updated": "2026-12-02T16:14:22"
+        "publication_updated": "2026-12-04T15:36:24"
       },
       {
         "title": "Finance Bill Committee: New Clause 24",
@@ -233,8 +233,8 @@
         "publication_updated": "2026-11-18T19:24:05"
       }
     ],
-    "period_start": "2026-09-05",
-    "period_end": "2026-12-04",
+    "period_start": "2026-09-06",
+    "period_end": "2026-12-05",
     "total_divisions": 25,
     "recorded_votes": 20,
     "participation_percent": 80.0,
