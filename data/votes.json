@@ -1,8 +1,8 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-06T16:01:54+00:00",
-  "checked_at": "2026-12-06T16:01:54+00:00",
+  "retrieved_at": "2026-12-07T20:22:09+00:00",
+  "checked_at": "2026-12-07T20:22:09+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -212,7 +212,7 @@
         "summary": "Aye",
         "vote": "Aye",
         "division_id": 2493,
-        "publication_updated": "2026-11-26T09:47:13"
+        "publication_updated": "2026-12-07T11:52:57"
       },
       {
         "title": "Finance Bill: Reasoned Amendment to Second Reading",
@@ -233,8 +233,8 @@
         "publication_updated": "2026-11-18T19:24:05"
       }
     ],
-    "period_start": "2026-09-07",
-    "period_end": "2026-12-06",
+    "period_start": "2026-09-08",
+    "period_end": "2026-12-07",
     "total_divisions": 25,
     "recorded_votes": 20,
     "participation_percent": 80.0,

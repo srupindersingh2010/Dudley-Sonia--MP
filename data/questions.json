@@ -1,12 +1,21 @@
 {
   "key": "questions",
   "source": "https://questions-statements.parliament.uk/written-questions",
-  "retrieved_at": "2026-12-06T16:01:54+00:00",
-  "checked_at": "2026-12-06T16:01:54+00:00",
+  "retrieved_at": "2026-12-07T20:22:09+00:00",
+  "checked_at": "2026-12-07T20:22:09+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Domestic Abuse: Older People",
+        "date": "2026-12-01T00:00:00",
+        "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/902440",
+        "summary": "To ask the Secretary of State for the Home Department, what steps she is taking to support older victims of domestic abuse.",
+        "answer": "Victims of domestic victims can be of any background, and any age. We know older victims can often be less visible and may go unrecognised for longer. It’s why we are …Investing in a dedicated helpline, and a one-to-one advocacy service, through the brill...",
+        "answered": "2026-12-07T00:00:00",
+        "department": "Home Office"
+      },
       {
         "title": "Recycling: Offices",
         "date": "2026-11-26T00:00:00",

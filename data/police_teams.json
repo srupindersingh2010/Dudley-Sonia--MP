@@ -1,8 +1,8 @@
 {
   "key": "police_teams",
   "source": "https://data.police.uk/docs/method/neighbourhoods/",
-  "retrieved_at": "2026-12-06T16:01:54+00:00",
-  "checked_at": "2026-12-06T16:01:54+00:00",
+  "retrieved_at": "2026-12-07T20:22:09+00:00",
+  "checked_at": "2026-12-07T20:22:09+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -127,25 +127,25 @@
             "issue": "Local retailers on Brierley Hill High Street and in Wordsley have raised concerns regarding the level of shop theft and its impact on their businesses. Whilst our ongoing activity has resulted in positive outcomes, tackling retail crime remains a key neighbourhood policing priority, particularly during the festive period.",
             "action": "December update:- As part of the ongoing commitment to tackling retail crime, officers have made several arrest attempts and dealt with offenders through appropriate out of court disposals and prosecutions. Regular patrols continue.  Officers have established strong working relationships with retail security teams and local partners to prevent crime, identify offenders and share intelligence.",
             "date": "2026-12-01T00:00:00",
-            "action_date": "2026-12-02T00:00:00"
+            "action_date": "2026-12-06T00:00:00"
           },
           {
             "issue": "Businesses and shoppers have told us that they are concerned about shoplifting and business crime in Brierley Hill and Wordsley area",
             "action": "December update:- We continue to work closely with our partners and local businesses across Brierley Hill to prevent and reduce retail crime. Our activity includes targeted patrols in key locations, engagement with retail staff and security teams, and the provision of crime prevention advice and support. The local action team continues to proactively identify, pursue and arrest repeat offenders, progressing investigations  and seeking prosecutions where appropriate.",
             "date": "2026-12-01T00:00:00",
-            "action_date": "2026-12-02T00:00:00"
+            "action_date": "2026-12-06T00:00:00"
           },
           {
             "issue": "Vehicle related ASB Local residents have raised concerns regarding vehicle related ASB in and around Brierley Hill and the Waterfront, highlighting the impact this behaviour is having on the local community.  Addressing these concerns remains a neighbourhood policing priority.",
             "action": "December update;- In response to concerns raised by local residents, Police Community Support Officers have increased patrols across the affected areas to deter ASB, identify those responsible and provide public reassurance. The neighbourhood policing team continues to monitor reports of vehicle ASB, identify emerging hotspots and respond appropriately to reported incidents.  We encourage members of the public to assist us in directing our resources effectively and taking appropriate enforcement action.",
             "date": "2026-12-01T00:00:00",
-            "action_date": "2026-12-02T00:00:00"
+            "action_date": "2026-12-06T00:00:00"
           },
           {
             "issue": "ASB and community safety in Wordsley We recognise the importance of addressing ASB and detrimental impact it can have on the quality of life of those living and working within our community.  Our priority is to identify and address local concerns, prevent persistent offending and ensure that residents and businesses feel safe and supported within Wordsley.",
             "action": "December update:- The neighbourhood policing team will focus on delivering targeted, high visibility patrols in areas identified through community engagement, reported incidents and local intelligence.  We will continue to strengthen our relationships with residents, businesses and partner agencies, working collaboratively to identify the underlying causes of ASB and develop sustainable solutions.  Where offending is identified, we will utilise appropriate powers and work with our partners to prevent further incidents.",
             "date": "2026-12-01T00:00:00",
-            "action_date": "2026-12-02T00:00:00"
+            "action_date": "2026-12-06T00:00:00"
           }
         ]
       },
