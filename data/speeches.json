@@ -1,12 +1,42 @@
 {
   "key": "speeches",
   "source": "https://hansard.parliament.uk/search/Contributions?memberId=5274",
-  "retrieved_at": "2026-12-07T20:22:09+00:00",
-  "checked_at": "2026-12-07T20:22:09+00:00",
+  "retrieved_at": "2026-12-08T19:12:22+00:00",
+  "checked_at": "2026-12-08T19:12:22+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Topical Questions",
+        "date": "2026-12-08",
+        "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/E8B3AD08-A1A9-4BEC-8D48-1855B47D6F6F/TopicalQuestions#contribution-0A16EAE2-D006-481E-B719-79750E52B1B5",
+        "summary": "T4. The UK has a rich and diverse finance industry, particularly its over £1 trillion of pension funds. However, I believe that they are still being underfunded and under-utilised, so what steps is my right hon. Friend the Chancellor taking to ensure that pension funds invest in every postcode—especially in Dudley and the Black Country—and how will he ensure that there is regional parity?",
+        "section": "Commons Chamber",
+        "member_id": 5274,
+        "id": "0A16EAE2-D006-481E-B719-79750E52B1B5",
+        "quote": true
+      },
+      {
+        "title": "Wren’s Nest National Nature Reserve",
+        "date": "2026-12-08",
+        "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/766EA74B-9CF1-48F3-B016-626EFEB6B32C/Wren’SNestNationalNatureReserve#contribution-A430FB18-0C4A-46FF-90AF-767BE3A815F4",
+        "summary": "The International Union of Geological Sciences has designated the Wren’s Nest as one of just 300 geological heritage sites across the whole world. However, the rich history remains a hidden gem in Dudley. Will my right hon. Friend meet me and the Dudley Canal and Tunnel Trust chief executive, Paul Crofts, to discuss the development of and investment in Wren’s Nest, and how the site can be connected via boat to finally unlock Dudley’s potential?",
+        "section": "Commons Chamber",
+        "member_id": 5274,
+        "id": "A430FB18-0C4A-46FF-90AF-767BE3A815F4",
+        "quote": true
+      },
+      {
+        "title": "Wren’s Nest National Nature Reserve",
+        "date": "2026-12-08",
+        "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/766EA74B-9CF1-48F3-B016-626EFEB6B32C/Wren’SNestNationalNatureReserve#contribution-1733C8EC-D01D-4B12-8E08-BEA5D8E81DDD",
+        "summary": "10. What assessment he has made of the potential merits of providing Government funding for the Wren’s Nest site in Dudley.",
+        "section": "Commons Chamber",
+        "member_id": 5274,
+        "id": "1733C8EC-D01D-4B12-8E08-BEA5D8E81DDD",
+        "quote": true
+      },
       {
         "title": "Ukraine",
         "date": "2026-12-07",
@@ -176,39 +206,9 @@
         "member_id": 5274,
         "id": "A55A53DA-8FE0-4AB3-A2D5-FD93F776588E",
         "quote": true
-      },
-      {
-        "title": "Business of the House",
-        "date": "2026-11-12",
-        "url": "https://hansard.parliament.uk/Commons/2026-11-12/debates/E58E6EB3-F2D4-4E7C-A8C8-029FE03D8F18/BusinessOfTheHouse#contribution-A715979C-03FC-46D0-8110-061F1B6FE4B9",
-        "summary": "Dudley will be celebrating the 40th anniversary of the Dudley winter ales fayre. I thank the Campaign for Real Ale in Dudley and South Staffordshire, which is celebrating 50 years, and its chairman, John Corser, for all the fantastic work they do to celebrate real ale. Will my right hon. Friend join me in raising a glass to all the volunteers and breweries, and will he agree to a debate on that?",
-        "section": "Commons Chamber",
-        "member_id": 5274,
-        "id": "A715979C-03FC-46D0-8110-061F1B6FE4B9",
-        "quote": true
-      },
-      {
-        "title": "Women’s Sport: Community Green Spaces",
-        "date": "2026-11-12",
-        "url": "https://hansard.parliament.uk/Commons/2026-11-12/debates/6A61D4EB-0BAD-40E2-A559-0A41D8E9E912/Women’SSportCommunityGreenSpaces#contribution-459944B0-4C49-4F8D-931E-7600685322AE",
-        "summary": "Dudley is home to outstanding female sporting talent, including boxer Kirstie Bavington and karate rising star Jess Wyman. Both have spoken to me about the lack of training facilities, financial support and a clear pathway to elite sport for young females. What action is the Secretary of State taking to ensure that female athletes receive the right support to fulfil their potential, and will she meet them?",
-        "section": "Commons Chamber",
-        "member_id": 5274,
-        "id": "459944B0-4C49-4F8D-931E-7600685322AE",
-        "quote": true
-      },
-      {
-        "title": "Topical Questions",
-        "date": "2026-11-10",
-        "url": "https://hansard.parliament.uk/Commons/2026-11-10/debates/C620E704-423E-4AC6-BDD2-26DADF431CD5/TopicalQuestions#contribution-6127D140-8C81-4CD4-AA0F-B1BAD0B80118",
-        "summary": "Over 60% of people in prison have speech, language or communication needs. Effective rehabilitation must be holistic. To prevent reoffending and provide support, it is paramount that we address not only the offending behaviour, but the underlying communication, health, education and social needs. What steps is my hon. Friend the Minister taking to ensure that access to speech and language therapists and other allied health professionals is available in prison?",
-        "section": "Commons Chamber",
-        "member_id": 5274,
-        "id": "6127D140-8C81-4CD4-AA0F-B1BAD0B80118",
-        "quote": true
       }
     ],
-    "total": 220,
+    "total": 223,
     "note": "Latest 20 spoken contributions, including oral questions and interventions. Extracts are Sonia Kumar’s words in the official record, not site commentary. Follow the source link for the full debate and context."
   }
 }

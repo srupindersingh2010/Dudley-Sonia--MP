@@ -1,12 +1,39 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-07T20:22:09+00:00",
-  "checked_at": "2026-12-07T20:22:09+00:00",
+  "retrieved_at": "2026-12-08T19:12:22+00:00",
+  "checked_at": "2026-12-08T19:12:22+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Northern Ireland poll (criteria and evidence): Ten Minute Rule",
+        "date": "2026-12-08T15:10:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2520",
+        "summary": "No recorded vote",
+        "vote": "No recorded vote",
+        "division_id": 2520,
+        "publication_updated": "2026-12-08T15:38:16"
+      },
+      {
+        "title": "European Partnership Bill: Second Reading",
+        "date": "2026-12-07T22:14:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2519",
+        "summary": "Aye",
+        "vote": "Aye",
+        "division_id": 2519,
+        "publication_updated": "2026-12-08T12:39:51"
+      },
+      {
+        "title": "European Partnership Bill Second Reading - Reasoned Amendment",
+        "date": "2026-12-07T22:00:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2518",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2518,
+        "publication_updated": "2026-12-07T22:15:06"
+      },
       {
         "title": "Energy Independence Bill: Second Reading",
         "date": "2026-12-03T17:09:00",
@@ -204,40 +231,13 @@
         "vote": "Aye",
         "division_id": 2494,
         "publication_updated": "2026-11-24T20:05:06"
-      },
-      {
-        "title": "Finance Bill: Second Reading",
-        "date": "2026-11-23T22:59:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2493",
-        "summary": "Aye",
-        "vote": "Aye",
-        "division_id": 2493,
-        "publication_updated": "2026-12-07T11:52:57"
-      },
-      {
-        "title": "Finance Bill: Reasoned Amendment to Second Reading",
-        "date": "2026-11-23T22:44:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2492",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2492,
-        "publication_updated": "2026-11-23T23:32:28"
-      },
-      {
-        "title": "Government Amendment to Opposition day debate on Rosebank oil field",
-        "date": "2026-11-18T19:11:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2490",
-        "summary": "Aye",
-        "vote": "Aye",
-        "division_id": 2490,
-        "publication_updated": "2026-11-18T19:24:05"
       }
     ],
-    "period_start": "2026-09-08",
-    "period_end": "2026-12-07",
+    "period_start": "2026-09-09",
+    "period_end": "2026-12-08",
     "total_divisions": 25,
-    "recorded_votes": 20,
-    "participation_percent": 80.0,
+    "recorded_votes": 19,
+    "participation_percent": 76.0,
     "note": "Recorded voting participation over the last 90 days: recorded votes (including tellers) divided by all published Commons divisions in that period. This is not a measure of attendance in Parliament. No recorded vote does not establish absence or the reason, and is not automatically an abstention. Read the exact division motion before interpreting a vote."
   }
 }

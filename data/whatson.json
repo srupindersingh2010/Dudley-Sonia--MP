@@ -1,8 +1,8 @@
 {
   "key": "whatson",
   "source": "https://whatson.parliament.uk/",
-  "retrieved_at": "2026-12-07T20:22:09+00:00",
-  "checked_at": "2026-12-07T20:22:09+00:00",
+  "retrieved_at": "2026-12-08T19:12:22+00:00",
+  "checked_at": "2026-12-08T19:12:22+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -99,6 +99,20 @@
         "cancelled": false
       },
       {
+        "title": "School Accountability",
+        "date": "2026-12-08",
+        "url": "https://whatson.parliament.uk/event/cal57499",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Online Safety: Raising the Age for social media",
+        "date": "2026-12-08",
+        "url": "https://whatson.parliament.uk/event/cal57500",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
         "title": "Northern Ireland Poll (Criteria and Evidence)",
         "date": "2026-12-08",
         "url": "https://whatson.parliament.uk/event/cal57293",
@@ -109,6 +123,13 @@
         "title": "Restoration and Renewal of the Palace of Westminster Programme",
         "date": "2026-12-08",
         "url": "https://whatson.parliament.uk/event/cal57408",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Delegated Legislation (Housing)",
+        "date": "2026-12-08",
+        "url": "https://whatson.parliament.uk/event/cal57498",
         "summary": "Main Chamber",
         "cancelled": false
       },
@@ -305,7 +326,7 @@
         "title": "Scottish Affairs Committee",
         "date": "2026-12-09T09:00",
         "url": "https://committees.parliament.uk/event/28544",
-        "summary": "Select & Joint Committees; Room 16, Palace of Westminster; The work of the department",
+        "summary": "Select & Joint Committees; Room 16, Palace of Westminster; The work of the department; The dual role of the Lord Advocate",
         "cancelled": false
       },
       {
@@ -351,7 +372,7 @@
         "cancelled": false
       },
       {
-        "title": "Chalk streams in Hertfordshire ",
+        "title": "No debate",
         "date": "2026-12-09T11:00",
         "url": "https://whatson.parliament.uk/event/cal57450",
         "summary": "Westminster Hall",
