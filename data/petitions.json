@@ -1,8 +1,8 @@
 {
   "key": "petitions",
   "source": "https://petition.parliament.uk/petitions.json?state=open",
-  "retrieved_at": "2026-12-08T19:12:22+00:00",
-  "checked_at": "2026-12-08T19:12:22+00:00",
+  "retrieved_at": "2026-12-09T21:54:03+00:00",
+  "checked_at": "2026-12-09T21:54:03+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -11,18 +11,18 @@
         "title": "Do not extend the BBC licence fee to streaming services",
         "url": "https://petition.parliament.uk/petitions/769762",
         "date": "2026-12-11",
-        "local_signatures": 1753,
-        "national_signatures": 1191883,
-        "summary": "1,753 signatures from Dudley; 1,191,883 nationally. Closes 2026-12-11.",
+        "local_signatures": 1759,
+        "national_signatures": 1198650,
+        "summary": "1,759 signatures from Dudley; 1,198,650 nationally. Closes 2026-12-11.",
         "ons_code": "E14001204"
       },
       {
         "title": "Reduce the state pension age to 65 for all",
         "url": "https://petition.parliament.uk/petitions/780269",
         "date": "2027-03-16",
-        "local_signatures": 186,
-        "national_signatures": 128308,
-        "summary": "186 signatures from Dudley; 128,308 nationally. Closes 2027-03-16.",
+        "local_signatures": 187,
+        "national_signatures": 128469,
+        "summary": "187 signatures from Dudley; 128,469 nationally. Closes 2027-03-16.",
         "ons_code": "E14001204"
       },
       {
@@ -30,17 +30,8 @@
         "url": "https://petition.parliament.uk/petitions/775267",
         "date": "2027-01-30",
         "local_signatures": 177,
-        "national_signatures": 182205,
-        "summary": "177 signatures from Dudley; 182,205 nationally. Closes 2027-01-30.",
-        "ons_code": "E14001204"
-      },
-      {
-        "title": "End the mandatory fortification of white flour with folic acid immediately",
-        "url": "https://petition.parliament.uk/petitions/769589",
-        "date": "2026-12-08",
-        "local_signatures": 174,
-        "national_signatures": 159517,
-        "summary": "174 signatures from Dudley; 159,517 nationally. Closes 2026-12-08.",
+        "national_signatures": 182270,
+        "summary": "177 signatures from Dudley; 182,270 nationally. Closes 2027-01-30.",
         "ons_code": "E14001204"
       },
       {
@@ -48,8 +39,8 @@
         "url": "https://petition.parliament.uk/petitions/773633",
         "date": "2027-01-15",
         "local_signatures": 162,
-        "national_signatures": 98250,
-        "summary": "162 signatures from Dudley; 98,250 nationally. Closes 2027-01-15.",
+        "national_signatures": 98562,
+        "summary": "162 signatures from Dudley; 98,562 nationally. Closes 2027-01-15.",
         "ons_code": "E14001204"
       },
       {
@@ -65,9 +56,9 @@
         "title": "End the religious slaughter exemption and require irreversible stunning",
         "url": "https://petition.parliament.uk/petitions/783423",
         "date": "2027-04-21",
-        "local_signatures": 110,
-        "national_signatures": 68380,
-        "summary": "110 signatures from Dudley; 68,380 nationally. Closes 2027-04-21.",
+        "local_signatures": 111,
+        "national_signatures": 70373,
+        "summary": "111 signatures from Dudley; 70,373 nationally. Closes 2027-04-21.",
         "ons_code": "E14001204"
       },
       {
@@ -75,8 +66,8 @@
         "url": "https://petition.parliament.uk/petitions/779197",
         "date": "2027-03-14",
         "local_signatures": 103,
-        "national_signatures": 39369,
-        "summary": "103 signatures from Dudley; 39,369 nationally. Closes 2027-03-14.",
+        "national_signatures": 39403,
+        "summary": "103 signatures from Dudley; 39,403 nationally. Closes 2027-03-14.",
         "ons_code": "E14001204"
       },
       {
@@ -84,8 +75,8 @@
         "url": "https://petition.parliament.uk/petitions/769616",
         "date": "2026-12-12",
         "local_signatures": 98,
-        "national_signatures": 56787,
-        "summary": "98 signatures from Dudley; 56,787 nationally. Closes 2026-12-12.",
+        "national_signatures": 56828,
+        "summary": "98 signatures from Dudley; 56,828 nationally. Closes 2026-12-12.",
         "ons_code": "E14001204"
       },
       {
@@ -93,14 +84,23 @@
         "url": "https://petition.parliament.uk/petitions/777710",
         "date": "2027-02-20",
         "local_signatures": 91,
-        "national_signatures": 89871,
-        "summary": "91 signatures from Dudley; 89,871 nationally. Closes 2027-02-20.",
+        "national_signatures": 90236,
+        "summary": "91 signatures from Dudley; 90,236 nationally. Closes 2027-02-20.",
+        "ons_code": "E14001204"
+      },
+      {
+        "title": "Reduce the retirement age for the NHS pension scheme to 60",
+        "url": "https://petition.parliament.uk/petitions/779519",
+        "date": "2027-03-17",
+        "local_signatures": 85,
+        "national_signatures": 47905,
+        "summary": "85 signatures from Dudley; 47,905 nationally. Closes 2027-03-17.",
         "ons_code": "E14001204"
       }
     ],
-    "candidate_count": 2228,
-    "examined_count": 992,
-    "detail_requests": 472,
+    "candidate_count": 2202,
+    "examined_count": 1008,
+    "detail_requests": 506,
     "note": "Open petitions ranked by signatures recorded in Dudley (ONS E14001204), not national totals. All open-petition listing pages checked; candidates eliminated only when national signatures are below the local top-ten cutoff. Live counts can change during collection. Petition signatures are not an opinion poll."
   }
 }

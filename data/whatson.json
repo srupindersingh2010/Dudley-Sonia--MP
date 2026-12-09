@@ -1,8 +1,8 @@
 {
   "key": "whatson",
   "source": "https://whatson.parliament.uk/",
-  "retrieved_at": "2026-12-08T19:12:22+00:00",
-  "checked_at": "2026-12-08T19:12:22+00:00",
+  "retrieved_at": "2026-12-09T21:54:03+00:00",
+  "checked_at": "2026-12-09T21:54:03+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -302,9 +302,16 @@
         "cancelled": false
       },
       {
-        "title": "Opposition Day (Ninth Alloted Day). Debate on a Motion in the name of the Official Opposition. Subject to be announced.",
+        "title": "Curriculum review",
         "date": "2026-12-09",
         "url": "https://whatson.parliament.uk/event/cal57409",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "BBC funding",
+        "date": "2026-12-09",
+        "url": "https://whatson.parliament.uk/event/cal57516",
         "summary": "Main Chamber",
         "cancelled": false
       },
@@ -498,24 +505,10 @@
         "cancelled": false
       },
       {
-        "title": "Visitor Levy (England) Bill",
-        "date": "2026-12-10T11:30",
-        "url": "https://committees.parliament.uk/event/28860",
-        "summary": "General Committee; Room 12, Palace of Westminster; Further to consider the Bill",
-        "cancelled": false
-      },
-      {
         "title": "Independent press regulation",
         "date": "2026-12-10T13:30",
         "url": "https://whatson.parliament.uk/event/cal57399",
         "summary": "Westminster Hall",
-        "cancelled": false
-      },
-      {
-        "title": "Visitor Levy (England) Bill",
-        "date": "2026-12-10T14:00",
-        "url": "https://committees.parliament.uk/event/28861",
-        "summary": "General Committee; Room 12, Palace of Westminster; Further to consider the Bill",
         "cancelled": false
       },
       {
