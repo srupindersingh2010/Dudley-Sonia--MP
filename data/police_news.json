@@ -2,7 +2,7 @@
   "key": "police_news",
   "source": "https://www.westmidlands.police.uk/news/",
   "retrieved_at": null,
-  "checked_at": "2026-12-09T21:54:03+00:00",
+  "checked_at": "2026-12-10T23:40:48+00:00",
   "status": "unavailable",
   "error": "HTTP 403",
   "data": {
