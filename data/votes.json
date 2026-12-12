@@ -1,8 +1,8 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-10T23:40:48+00:00",
-  "checked_at": "2026-12-10T23:40:48+00:00",
+  "retrieved_at": "2026-12-12T00:00:19+00:00",
+  "checked_at": "2026-12-12T00:00:19+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -95,7 +95,7 @@
         "summary": "Aye",
         "vote": "Aye",
         "division_id": 2517,
-        "publication_updated": "2026-12-03T17:47:08"
+        "publication_updated": "2026-12-11T14:37:59"
       },
       {
         "title": "Energy Independence Bill: Reasoned Amendment to Second Reading",
@@ -104,7 +104,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2516,
-        "publication_updated": "2026-12-03T17:14:09"
+        "publication_updated": "2026-12-11T14:37:45"
       },
       {
         "title": "Opposition day: Maternity services",
@@ -233,8 +233,8 @@
         "publication_updated": "2026-12-03T18:53:20"
       }
     ],
-    "period_start": "2026-09-11",
-    "period_end": "2026-12-10",
+    "period_start": "2026-09-13",
+    "period_end": "2026-12-12",
     "total_divisions": 25,
     "recorded_votes": 20,
     "participation_percent": 80.0,

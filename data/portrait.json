@@ -1,8 +1,8 @@
 {
   "key": "portrait",
   "source": "https://members-api.parliament.uk/api/Members/5274/Portrait",
-  "retrieved_at": "2026-12-10T23:40:48+00:00",
-  "checked_at": "2026-12-10T23:40:48+00:00",
+  "retrieved_at": "2026-12-12T00:00:19+00:00",
+  "checked_at": "2026-12-12T00:00:19+00:00",
   "status": "ok",
   "error": null,
   "data": {
