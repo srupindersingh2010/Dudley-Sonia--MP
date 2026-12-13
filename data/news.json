@@ -1,8 +1,8 @@
 {
   "key": "news",
   "source": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-  "retrieved_at": "2026-12-12T22:50:56+00:00",
-  "checked_at": "2026-12-12T22:50:56+00:00",
+  "retrieved_at": "2026-12-13T22:25:47+00:00",
+  "checked_at": "2026-12-13T22:25:47+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -199,19 +199,19 @@
         "url": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml",
         "status": "ok",
         "matching_items": 0,
-        "retrieved_at": "2026-12-12T22:50:56.749628+00:00"
+        "retrieved_at": "2026-12-13T22:25:47.833081+00:00"
       },
       {
         "url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "status": "ok",
-        "matching_items": 23,
-        "retrieved_at": "2026-12-12T22:50:56.749628+00:00"
+        "status": "stale",
+        "retrieved_at": "2026-12-12T22:50:56.749628+00:00",
+        "note": "HTTPError"
       }
     ],
     "feed_cache": {
       "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml": {
         "items": [],
-        "retrieved_at": "2026-12-12T22:50:56.749628+00:00"
+        "retrieved_at": "2026-12-13T22:25:47.833081+00:00"
       },
       "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en": {
         "items": [
@@ -403,6 +403,6 @@
         "retrieved_at": "2026-12-12T22:50:56.749628+00:00"
       }
     },
-    "note": "Headlines mentioning Sonia Kumar, with links to publishers. Google News RSS supplements the BBC regional feed; it may include opinion or wider coverage. No article text is republished. Unavailable feeds: https://sonia-kumar.co.uk/feed/. Last successful feed records retained where available."
+    "note": "Headlines mentioning Sonia Kumar, with links to publishers. Google News RSS supplements the BBC regional feed; it may include opinion or wider coverage. No article text is republished. Unavailable feeds: https://sonia-kumar.co.uk/feed/, https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en. Last successful feed records retained where available."
   }
 }

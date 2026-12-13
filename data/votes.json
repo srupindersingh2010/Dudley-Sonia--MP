@@ -1,8 +1,8 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-12T22:50:56+00:00",
-  "checked_at": "2026-12-12T22:50:56+00:00",
+  "retrieved_at": "2026-12-13T22:25:47+00:00",
+  "checked_at": "2026-12-13T22:25:47+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -233,8 +233,8 @@
         "publication_updated": "2026-12-03T18:53:20"
       }
     ],
-    "period_start": "2026-09-13",
-    "period_end": "2026-12-12",
+    "period_start": "2026-09-14",
+    "period_end": "2026-12-13",
     "total_divisions": 25,
     "recorded_votes": 20,
     "participation_percent": 80.0,
