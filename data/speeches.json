@@ -1,12 +1,22 @@
 {
   "key": "speeches",
   "source": "https://hansard.parliament.uk/search/Contributions?memberId=5274",
-  "retrieved_at": "2026-12-13T22:25:47+00:00",
-  "checked_at": "2026-12-13T22:25:47+00:00",
+  "retrieved_at": "2026-12-15T02:59:26+00:00",
+  "checked_at": "2026-12-15T02:59:26+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Critical Energy Infrastructure Security",
+        "date": "2026-12-14",
+        "url": "https://hansard.parliament.uk/Commons/2026-12-14/debates/07EE920B-6A71-4946-930E-46285D30FB61/CriticalEnergyInfrastructureSecurity#contribution-4A0FF96D-7B6F-4A3D-943A-6AFB6AE311FB",
+        "summary": "This morning I met the Defence Minister and small and medium-sized enterprises in Dudley to discuss strengthening defence supply chains in the Black Country. In the age of warfare, protecting our critical infrastructure matters the most, but small firms in defence and energy lack the resources of larger companies, and many lack the technological capabilities. What cross-departmental work is my hon. Friend doing to protect SMEs to withstand cyber-attacks?",
+        "section": "Commons Chamber",
+        "member_id": 5274,
+        "id": "4A0FF96D-7B6F-4A3D-943A-6AFB6AE311FB",
+        "quote": true
+      },
       {
         "title": "Topical Questions",
         "date": "2026-12-10",
@@ -196,19 +206,9 @@
         "member_id": 5274,
         "id": "3BA0588E-D72B-424F-887B-2421155CA77A",
         "quote": true
-      },
-      {
-        "title": "Topical Questions",
-        "date": "2026-11-16",
-        "url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/DB9BEED7-5B6C-4371-B333-41CEDAF0EBEA/TopicalQuestions#contribution-29618F5D-DA07-44E1-B2EF-AC06C51627A1",
-        "summary": "In Dudley, the number of home-educated children is rising due to the lack of alternative provision for SEND children who are not managing in mainstream schools, and parents are crying out for support. Will the Secretary of State back Dudley Academies Trust’s proposal for alternative provision for under-16s, and meet us to discuss giving every child the best start in life?",
-        "section": "Commons Chamber",
-        "member_id": 5274,
-        "id": "29618F5D-DA07-44E1-B2EF-AC06C51627A1",
-        "quote": true
       }
     ],
-    "total": 224,
+    "total": 225,
     "note": "Latest 20 spoken contributions, including oral questions and interventions. Extracts are Sonia Kumar’s words in the official record, not site commentary. Follow the source link for the full debate and context."
   }
 }

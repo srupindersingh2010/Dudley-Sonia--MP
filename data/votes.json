@@ -1,12 +1,39 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-13T22:25:47+00:00",
-  "checked_at": "2026-12-13T22:25:47+00:00",
+  "retrieved_at": "2026-12-15T02:59:26+00:00",
+  "checked_at": "2026-12-15T02:59:26+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Highways (Financing) Bill Report: Amendment 6",
+        "date": "2026-12-14T19:41:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2530",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2530,
+        "publication_updated": "2026-12-14T19:53:27"
+      },
+      {
+        "title": "Highways (Financing) Bill: Amendment 72",
+        "date": "2026-12-14T19:30:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2529",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2529,
+        "publication_updated": "2026-12-14T19:42:46"
+      },
+      {
+        "title": "Highways (Financing) Bill Report: New Clause 7",
+        "date": "2026-12-14T19:17:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2528",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2528,
+        "publication_updated": "2026-12-14T20:26:25"
+      },
       {
         "title": "Opposition Day: BBC funding",
         "date": "2026-12-09T18:58:00",
@@ -204,40 +231,13 @@
         "vote": "No",
         "division_id": 2503,
         "publication_updated": "2026-12-01T15:23:09"
-      },
-      {
-        "title": "Finance Bill Committee: New Clause 3",
-        "date": "2026-11-30T20:32:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2502",
-        "summary": "No recorded vote",
-        "vote": "No recorded vote",
-        "division_id": 2502,
-        "publication_updated": "2026-12-01T15:22:13"
-      },
-      {
-        "title": "Finance Bill Committee: Clause 7 stand part",
-        "date": "2026-11-30T20:19:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2501",
-        "summary": "No recorded vote",
-        "vote": "No recorded vote",
-        "division_id": 2501,
-        "publication_updated": "2026-12-01T16:43:13"
-      },
-      {
-        "title": "Finance Bill Committee: New Clause 1",
-        "date": "2026-11-30T19:12:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2500",
-        "summary": "No recorded vote",
-        "vote": "No recorded vote",
-        "division_id": 2500,
-        "publication_updated": "2026-12-03T18:53:20"
       }
     ],
-    "period_start": "2026-09-14",
-    "period_end": "2026-12-13",
+    "period_start": "2026-09-16",
+    "period_end": "2026-12-15",
     "total_divisions": 25,
-    "recorded_votes": 20,
-    "participation_percent": 80.0,
+    "recorded_votes": 23,
+    "participation_percent": 92.0,
     "note": "Recorded voting participation over the last 90 days: recorded votes (including tellers) divided by all published Commons divisions in that period. This is not a measure of attendance in Parliament. No recorded vote does not establish absence or the reason, and is not automatically an abstention. Read the exact division motion before interpreting a vote."
   }
 }

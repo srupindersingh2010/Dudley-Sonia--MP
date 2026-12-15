@@ -1,538 +1,461 @@
 {
   "key": "whatson",
   "source": "https://whatson.parliament.uk/",
-  "retrieved_at": "2026-12-13T22:25:47+00:00",
-  "checked_at": "2026-12-13T22:25:47+00:00",
+  "retrieved_at": "2026-12-15T02:59:26+00:00",
+  "checked_at": "2026-12-15T02:59:26+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
       {
-        "title": "Poundland Administration",
-        "date": "2026-12-07",
-        "url": "https://whatson.parliament.uk/event/cal57492",
+        "title": "To ask the Secretary of State for Energy Security and Net Zero if she will make a statement on the Russian cyberattack targeting the United Kingdom’s energy sector and the measures being taken to safeguard Britain's critical energy infrastructure against hostile state actors",
+        "date": "2026-12-14",
+        "url": "https://whatson.parliament.uk/event/cal57576",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "Ukraine Update",
-        "date": "2026-12-07",
-        "url": "https://whatson.parliament.uk/event/cal57493",
+        "title": "Northern Ireland update",
+        "date": "2026-12-14",
+        "url": "https://whatson.parliament.uk/event/cal57577",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "European Partnership Bill: Second Reading",
-        "date": "2026-12-07",
-        "url": "https://whatson.parliament.uk/event/cal57422",
+        "title": "Cyber Security and Resilience (Network and Information Systems) Bill: Consideration of Lords Message",
+        "date": "2026-12-14",
+        "url": "https://whatson.parliament.uk/event/cal57552",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "Business of the House (8 December)",
-        "date": "2026-12-07",
-        "url": "https://whatson.parliament.uk/event/cal57491",
+        "title": "Highways (Financing) Bill: Remaining stages",
+        "date": "2026-12-14",
+        "url": "https://whatson.parliament.uk/event/cal57474",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "Procedure Committee",
-        "date": "2026-12-07",
-        "url": "https://whatson.parliament.uk/event/cal57489",
+        "title": "International Development Committee; Joint Committee on the National Security Strategy",
+        "date": "2026-12-14",
+        "url": "https://whatson.parliament.uk/event/cal57575",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "Future of Natural England ",
-        "date": "2026-12-07",
-        "url": "https://whatson.parliament.uk/event/cal57417",
+        "title": "Fraud and misconduct in the voluntary insolvency of companies",
+        "date": "2026-12-14",
+        "url": "https://whatson.parliament.uk/event/cal57485",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
         "title": "Scottish Affairs Committee",
-        "date": "2026-12-07T09:00",
-        "url": "https://committees.parliament.uk/event/28543",
-        "summary": "Select & Joint Committees; Edinburgh; The dual role of the Lord Advocate",
+        "date": "2026-12-14T09:00",
+        "url": "https://committees.parliament.uk/event/28546",
+        "summary": "Select & Joint Committees; Glasgow; One-off: Edinburgh & Glasgow Fires",
         "cancelled": false
       },
       {
-        "title": "Home Office (including Topical Questions)",
-        "date": "2026-12-07T14:30",
-        "url": "https://whatson.parliament.uk/event/cal57041",
+        "title": "Housing, Communities and Local Government (including Topical Questions)",
+        "date": "2026-12-14T14:30",
+        "url": "https://whatson.parliament.uk/event/cal57049",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
         "title": "Public Accounts Committee",
-        "date": "2026-12-07T15:00",
-        "url": "https://committees.parliament.uk/event/28955",
-        "summary": "Select & Joint Committees; The Grimond Room, Portcullis House; HMRC's tax debt reduction efforts",
+        "date": "2026-12-14T15:00",
+        "url": "https://committees.parliament.uk/event/28983",
+        "summary": "Select & Joint Committees; Room 8, Palace of Westminster; Affordability of the Defence Investment Plan",
         "cancelled": false
       },
       {
         "title": "National Policy Statement for Data Centres Committee",
-        "date": "2026-12-07T15:30",
-        "url": "https://committees.parliament.uk/event/28940",
+        "date": "2026-12-14T15:30",
+        "url": "https://committees.parliament.uk/event/28942",
         "summary": "Select & Joint Committees; The Boothroyd Room, Portcullis House; Scrutiny of the draft National Policy Statement for Data Centres",
         "cancelled": false
       },
       {
-        "title": "e-petition 737327 relating to a requirement for non-stunned and stunned meat to be labelled accordingly",
-        "date": "2026-12-07T16:30",
-        "url": "https://whatson.parliament.uk/event/cal57141",
+        "title": "e-petition 766919 relating to the law on unfitness to plead ",
+        "date": "2026-12-14T16:30",
+        "url": "https://whatson.parliament.uk/event/cal57405",
         "summary": "Westminster Hall",
         "cancelled": false
       },
       {
         "title": "First Delegated Legislation Committee",
-        "date": "2026-12-07T18:00",
-        "url": "https://committees.parliament.uk/event/29028",
-        "summary": "General Committee; Room 9, Palace of Westminster; The draft Financial Services and Markets Act 2023 (Central Counterparties Compensation Scheme) (Independent Valuers) Regulations 2026; The draft Securitisation (Amendment and Miscellaneous Provisions) Regulations 2026",
+        "date": "2026-12-14T18:00",
+        "url": "https://committees.parliament.uk/event/29123",
+        "summary": "General Committee; Room 9, Palace of Westminster; The Housing (Empty Dwelling Management Orders) (Prescribed Period of Time and Prescribed Requirements) (England) (Amendment) Order 2026 (SI, 2026, No. 1085)",
         "cancelled": false
       },
       {
-        "title": "Second Delegated Legislation Committee",
-        "date": "2026-12-07T18:00",
-        "url": "https://committees.parliament.uk/event/29029",
-        "summary": "General Committee; Room 11, Palace of Westminster; The draft Revised Code of Practice on Fair and Transparent Distribution of Tips",
+        "title": " e-petition 769589 relating to the mandatory fortification of white flour with folic acid",
+        "date": "2026-12-14T18:00",
+        "url": "https://whatson.parliament.uk/event/cal57248",
+        "summary": "Westminster Hall",
         "cancelled": false
       },
       {
-        "title": "School Accountability",
-        "date": "2026-12-08",
-        "url": "https://whatson.parliament.uk/event/cal57499",
+        "title": "Northern Ireland Ministers Accountability (Public Standards and Sanctions)",
+        "date": "2026-12-15",
+        "url": "https://whatson.parliament.uk/event/cal57401",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "Online Safety: Raising the Age for social media",
-        "date": "2026-12-08",
-        "url": "https://whatson.parliament.uk/event/cal57500",
+        "title": "Commonhold and Leasehold Reform Bill: Second reading",
+        "date": "2026-12-15",
+        "url": "https://whatson.parliament.uk/event/cal57475",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "Northern Ireland Poll (Criteria and Evidence)",
-        "date": "2026-12-08",
-        "url": "https://whatson.parliament.uk/event/cal57293",
+        "title": "Government support for humanitarian conditions in Ukraine and the protection of disabled Ukrainians ",
+        "date": "2026-12-15",
+        "url": "https://whatson.parliament.uk/event/cal57556",
         "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Restoration and Renewal of the Palace of Westminster Programme",
-        "date": "2026-12-08",
-        "url": "https://whatson.parliament.uk/event/cal57408",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Delegated Legislation (Housing)",
-        "date": "2026-12-08",
-        "url": "https://whatson.parliament.uk/event/cal57498",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Future of research institutes in higher education",
-        "date": "2026-12-08",
-        "url": "https://whatson.parliament.uk/event/cal57482",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Visitor Levy (England) Bill",
-        "date": "2026-12-08T09:25",
-        "url": "https://committees.parliament.uk/event/28858",
-        "summary": "General Committee; Room 12, Palace of Westminster; Further to consider the Bill",
-        "cancelled": false
-      },
-      {
-        "title": "Digital, Culture, Media and Sport Committee",
-        "date": "2026-12-08T09:30",
-        "url": "https://committees.parliament.uk/event/28674",
-        "summary": "Select & Joint Committees; The Macmillan Room, Portcullis House; Non-Disclosure Agreements",
         "cancelled": false
       },
       {
         "title": "Education Committee",
-        "date": "2026-12-08T09:30",
-        "url": "https://committees.parliament.uk/event/28882",
-        "summary": "Select & Joint Committees; The Boothroyd Room, Portcullis House; Children and Young People's Mental Health",
+        "date": "2026-12-15T09:00",
+        "url": "https://committees.parliament.uk/event/29033",
+        "summary": "Select & Joint Committees; The Grimond Room, Portcullis House; The work of the Office for Standards in Education, Children’s Services and Skills (Ofsted)",
+        "cancelled": false
+      },
+      {
+        "title": "Digital, Culture, Media and Sport Committee",
+        "date": "2026-12-15T09:30",
+        "url": "https://committees.parliament.uk/event/28744",
+        "summary": "Select & Joint Committees; Room 16, Palace of Westminster; National Youth Strategy: One year on",
+        "cancelled": false
+      },
+      {
+        "title": "Environment, Food and Rural Affairs Committee",
+        "date": "2026-12-15T09:30",
+        "url": "https://committees.parliament.uk/event/29001",
+        "summary": "Select & Joint Committees; The Macmillan Room, Portcullis House; Biosecurity and animal welfare",
         "cancelled": false
       },
       {
         "title": "Treasury Committee",
-        "date": "2026-12-08T09:30",
-        "url": "https://committees.parliament.uk/event/28990",
-        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; Insurers",
+        "date": "2026-12-15T09:30",
+        "url": "https://committees.parliament.uk/event/29057",
+        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; Appointment of Daniel E. Pinto to the Bank of England's Financial Policy Committee",
         "cancelled": false
       },
       {
-        "title": "Housing, Communities and Local Government Committee",
-        "date": "2026-12-08T09:30",
-        "url": "https://committees.parliament.uk/event/29006",
-        "summary": "Select & Joint Committees; The Grimond Room, Portcullis House; Building safety and developer accountability",
-        "cancelled": false
-      },
-      {
-        "title": "Children’s safety on online gaming platforms",
-        "date": "2026-12-08T09:30",
-        "url": "https://whatson.parliament.uk/event/cal57423",
+        "title": "Freedom of religion or belief for children and young people",
+        "date": "2026-12-15T09:30",
+        "url": "https://whatson.parliament.uk/event/cal57425",
         "summary": "Westminster Hall",
         "cancelled": false
       },
       {
         "title": "Administration Committee",
-        "date": "2026-12-08T10:00",
-        "url": "https://committees.parliament.uk/event/28342",
-        "summary": "Select & Joint Committees; Room 8, Palace of Westminster",
+        "date": "2026-12-15T10:00",
+        "url": "https://committees.parliament.uk/event/28343",
+        "summary": "Select & Joint Committees; Room 15, Palace of Westminster; General Election Planning",
         "cancelled": false
       },
       {
         "title": "Defence Committee",
-        "date": "2026-12-08T10:00",
-        "url": "https://committees.parliament.uk/event/28437",
-        "summary": "Select & Joint Committees; The Wilson Room, Portcullis House; The UK's Article 3 obligations and the Defence Readiness Bill",
+        "date": "2026-12-15T10:00",
+        "url": "https://committees.parliament.uk/event/28636",
+        "summary": "Select & Joint Committees; The Boothroyd Room, Portcullis House; The work of the Chief of Defence Staff",
         "cancelled": false
       },
       {
-        "title": "Public Accounts Commission",
-        "date": "2026-12-08T10:00",
-        "url": "https://committees.parliament.uk/event/28909",
-        "summary": "Select & Joint Committees; Room 6, Palace of Westminster; NAO Board appointments",
+        "title": "Foreign Affairs Committee",
+        "date": "2026-12-15T10:00",
+        "url": "https://committees.parliament.uk/event/29047",
+        "summary": "Select & Joint Committees; The Wilson Room, Portcullis House; Work of the Foreign, Commonwealth and Development Office",
         "cancelled": false
       },
       {
-        "title": "Women in the armed forces",
-        "date": "2026-12-08T11:00",
-        "url": "https://whatson.parliament.uk/event/cal57445",
+        "title": "Road safety on the A483",
+        "date": "2026-12-15T11:00",
+        "url": "https://whatson.parliament.uk/event/cal57502",
         "summary": "Westminster Hall",
         "cancelled": false
       },
       {
-        "title": "HM Treasury (including Topical Questions)",
-        "date": "2026-12-08T11:30",
-        "url": "https://whatson.parliament.uk/event/cal57042",
+        "title": "Modernisation Committee",
+        "date": "2026-12-15T11:30",
+        "url": "https://committees.parliament.uk/event/28764",
+        "summary": "Select & Joint Committees; Room 8, Palace of Westminster; Access to the House of Commons and its Procedures",
+        "cancelled": false
+      },
+      {
+        "title": "Justice (including Topical Questions)",
+        "date": "2026-12-15T11:30",
+        "url": "https://whatson.parliament.uk/event/cal57051",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
         "title": "Health and Social Care Committee",
-        "date": "2026-12-08T12:00",
-        "url": "https://committees.parliament.uk/event/28949",
-        "summary": "Select & Joint Committees; Room 6, Palace of Westminster",
-        "cancelled": false
-      },
-      {
-        "title": "Business, Innovation, Science and Trade Committee",
-        "date": "2026-12-08T13:30",
-        "url": "https://committees.parliament.uk/event/28960",
-        "summary": "Select & Joint Committees; The Grimond Room, Portcullis House; UK export support services",
-        "cancelled": false
-      },
-      {
-        "title": "International Development Committee",
-        "date": "2026-12-08T13:30",
-        "url": "https://committees.parliament.uk/event/29007",
-        "summary": "Select & Joint Committees; The Wilson Room, Portcullis House; Rohingya refugees",
-        "cancelled": false
-      },
-      {
-        "title": "Visitor Levy (England) Bill",
-        "date": "2026-12-08T14:00",
-        "url": "https://committees.parliament.uk/event/28859",
-        "summary": "General Committee; Room 12, Palace of Westminster; Further to consider the Bill",
-        "cancelled": false
-      },
-      {
-        "title": "Justice Committee",
-        "date": "2026-12-08T14:00",
-        "url": "https://committees.parliament.uk/event/28931",
-        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; Work of the Lord Chancellor",
-        "cancelled": false
-      },
-      {
-        "title": "Public Administration and Constitutional Affairs Committee",
-        "date": "2026-12-08T14:00",
-        "url": "https://committees.parliament.uk/event/28946",
-        "summary": "Select & Joint Committees; Room 8, Palace of Westminster; The work of the Cabinet Office",
-        "cancelled": false
-      },
-      {
-        "title": "Funding for hospice services",
-        "date": "2026-12-08T14:30",
-        "url": "https://whatson.parliament.uk/event/cal57446",
-        "summary": "Westminster Hall",
-        "cancelled": false
-      },
-      {
-        "title": "Transport Committee",
-        "date": "2026-12-08T16:00",
-        "url": "https://committees.parliament.uk/event/28269",
-        "summary": "Select & Joint Committees; Room 15, Palace of Westminster",
-        "cancelled": false
-      },
-      {
-        "title": "Backbench Business Committee",
-        "date": "2026-12-08T16:00",
-        "url": "https://committees.parliament.uk/event/28978",
-        "summary": "Select & Joint Committees; Room 16, Palace of Westminster; Proposals for backbench debates",
-        "cancelled": false
-      },
-      {
-        "title": "4G and 5G licences and mobile service quality",
-        "date": "2026-12-08T16:00",
-        "url": "https://whatson.parliament.uk/event/cal57447",
-        "summary": "Westminster Hall",
-        "cancelled": false
-      },
-      {
-        "title": "Tackling organised waste crime and illegal waste dumping ",
-        "date": "2026-12-08T16:30",
-        "url": "https://whatson.parliament.uk/event/cal57448",
-        "summary": "Westminster Hall",
-        "cancelled": false
-      },
-      {
-        "title": "Incitement to Sexual Violence (Prohibition)",
-        "date": "2026-12-09",
-        "url": "https://whatson.parliament.uk/event/cal57398",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Curriculum review",
-        "date": "2026-12-09",
-        "url": "https://whatson.parliament.uk/event/cal57409",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "BBC funding",
-        "date": "2026-12-09",
-        "url": "https://whatson.parliament.uk/event/cal57516",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "International Human Rights Day",
-        "date": "2026-12-09",
-        "url": "https://whatson.parliament.uk/event/cal57483",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Energy Security and Net Zero Committee",
-        "date": "2026-12-09T08:45",
-        "url": "https://committees.parliament.uk/event/28993",
-        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; Warm and comfortable homes",
-        "cancelled": false
-      },
-      {
-        "title": "Scottish Affairs Committee",
-        "date": "2026-12-09T09:00",
-        "url": "https://committees.parliament.uk/event/28544",
-        "summary": "Select & Joint Committees; Room 16, Palace of Westminster; The work of the department; The dual role of the Lord Advocate",
-        "cancelled": false
-      },
-      {
-        "title": "Northern Ireland Affairs Committee",
-        "date": "2026-12-09T09:00",
-        "url": "https://committees.parliament.uk/event/28788",
-        "summary": "Select & Joint Committees; The Wilson Room, Portcullis House; Support for ethnic minority communities in Northern Ireland",
-        "cancelled": false
-      },
-      {
-        "title": "Work and Pensions Committee",
-        "date": "2026-12-09T09:00",
-        "url": "https://committees.parliament.uk/event/28988",
-        "summary": "Select & Joint Committees; Room 6, Palace of Westminster; Making PIP fit for purpose: The Timms Review",
-        "cancelled": false
-      },
-      {
-        "title": "Transport Committee",
-        "date": "2026-12-09T09:15",
-        "url": "https://committees.parliament.uk/event/28275",
-        "summary": "Select & Joint Committees; Room 15, Palace of Westminster; Road Safety Strategy",
-        "cancelled": false
-      },
-      {
-        "title": "Digital, Culture, Media and Sport Committee",
-        "date": "2026-12-09T09:30",
-        "url": "https://committees.parliament.uk/event/28892",
+        "date": "2026-12-15T12:00",
+        "url": "https://committees.parliament.uk/event/28950",
         "summary": "Select & Joint Committees; Room 5, Palace of Westminster",
         "cancelled": false
       },
       {
-        "title": "Housing, Communities and Local Government Committee",
-        "date": "2026-12-09T09:30",
-        "url": "https://committees.parliament.uk/event/28962",
-        "summary": "Select & Joint Committees; The Grimond Room, Portcullis House; Overnight Visitor Levy",
+        "title": "Home Affairs Committee",
+        "date": "2026-12-15T14:00",
+        "url": "https://committees.parliament.uk/event/27670",
+        "summary": "Select & Joint Committees; The Grimond Room, Portcullis House; Work-based immigration",
         "cancelled": false
       },
       {
-        "title": "Impact of AI on cyber security ",
-        "date": "2026-12-09T09:30",
-        "url": "https://whatson.parliament.uk/event/cal57449",
+        "title": "Justice Committee",
+        "date": "2026-12-15T14:00",
+        "url": "https://committees.parliament.uk/event/28933",
+        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House",
+        "cancelled": false
+      },
+      {
+        "title": "Business, Innovation, Science and Trade Committee",
+        "date": "2026-12-15T14:00",
+        "url": "https://committees.parliament.uk/event/29055",
+        "summary": "Select & Joint Committees; The Wilson Room, Portcullis House; Employment rights",
+        "cancelled": false
+      },
+      {
+        "title": "Government support for off grid households",
+        "date": "2026-12-15T14:30",
+        "url": "https://whatson.parliament.uk/event/cal57503",
         "summary": "Westminster Hall",
         "cancelled": false
       },
       {
-        "title": "No debate",
-        "date": "2026-12-09T11:00",
-        "url": "https://whatson.parliament.uk/event/cal57450",
+        "title": "Finance Committee (Commons)",
+        "date": "2026-12-15T15:00",
+        "url": "https://committees.parliament.uk/event/25907",
+        "summary": "Select & Joint Committees; Room 15, Palace of Westminster",
+        "cancelled": false
+      },
+      {
+        "title": "Transport Committee",
+        "date": "2026-12-15T16:00",
+        "url": "https://committees.parliament.uk/event/28270",
+        "summary": "Select & Joint Committees; The Macmillan Room, Portcullis House",
+        "cancelled": false
+      },
+      {
+        "title": "Backbench Business Committee",
+        "date": "2026-12-15T16:00",
+        "url": "https://committees.parliament.uk/event/29061",
+        "summary": "Select & Joint Committees; Room 16, Palace of Westminster; Proposals for backbench debates",
+        "cancelled": false
+      },
+      {
+        "title": "Future of St Mary’s Hospital, London",
+        "date": "2026-12-15T16:00",
+        "url": "https://whatson.parliament.uk/event/cal57504",
         "summary": "Westminster Hall",
         "cancelled": false
       },
       {
-        "title": "Wales",
-        "date": "2026-12-09T11:30",
-        "url": "https://whatson.parliament.uk/event/cal57043",
+        "title": "UN Genocide Prevention Day and UK obligations under the Genocide Convention",
+        "date": "2026-12-15T16:30",
+        "url": "https://whatson.parliament.uk/event/cal57505",
+        "summary": "Westminster Hall",
+        "cancelled": false
+      },
+      {
+        "title": "National register of asylum accommodation",
+        "date": "2026-12-16",
+        "url": "https://whatson.parliament.uk/event/cal57402",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [Lords]: Remaining stages ",
+        "date": "2026-12-16",
+        "url": "https://whatson.parliament.uk/event/cal57476",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Opposition Day (Seventh Allotted Day. Second Part). Debate on a Motion in the name of the Official Opposition. Subject to be announced ",
+        "date": "2026-12-16",
+        "url": "https://whatson.parliament.uk/event/cal57477",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Government support for a southern rail link to Heathrow ",
+        "date": "2026-12-16",
+        "url": "https://whatson.parliament.uk/event/cal57557",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Northern Ireland Affairs Committee",
+        "date": "2026-12-16T08:45",
+        "url": "https://committees.parliament.uk/event/28789",
+        "summary": "Select & Joint Committees; The Boothroyd Room, Portcullis House; Parades in Northern Ireland",
+        "cancelled": false
+      },
+      {
+        "title": "Energy Security and Net Zero Committee",
+        "date": "2026-12-16T08:45",
+        "url": "https://committees.parliament.uk/event/28996",
+        "summary": "Select & Joint Committees; The Wilson Room, Portcullis House; Work of GB Energy; Work of NESO",
+        "cancelled": false
+      },
+      {
+        "title": "Science and Technology Committee (Commons)",
+        "date": "2026-12-16T09:00",
+        "url": "https://committees.parliament.uk/event/28420",
+        "summary": "Select & Joint Committees; The Macmillan Room, Portcullis House; Low-energy computing",
+        "cancelled": false
+      },
+      {
+        "title": "Transport Committee",
+        "date": "2026-12-16T09:15",
+        "url": "https://committees.parliament.uk/event/28276",
+        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; Work of the Secretary of State for Transport",
+        "cancelled": false
+      },
+      {
+        "title": "Health and Social Care Committee",
+        "date": "2026-12-16T09:15",
+        "url": "https://committees.parliament.uk/event/28957",
+        "summary": "Select & Joint Committees; The Grimond Room, Portcullis House; Primodos",
+        "cancelled": false
+      },
+      {
+        "title": "Scotland’s economy",
+        "date": "2026-12-16T09:30",
+        "url": "https://whatson.parliament.uk/event/cal57506",
+        "summary": "Westminster Hall",
+        "cancelled": false
+      },
+      {
+        "title": "International debt relief and the role of multilateral development organisations",
+        "date": "2026-12-16T11:00",
+        "url": "https://whatson.parliament.uk/event/cal57507",
+        "summary": "Westminster Hall",
+        "cancelled": false
+      },
+      {
+        "title": "Women and Equalities (including Topical Questions)",
+        "date": "2026-12-16T11:30",
+        "url": "https://whatson.parliament.uk/event/cal57052",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
         "title": "Main Chamber",
-        "date": "2026-12-09T12:00",
-        "url": "https://whatson.parliament.uk/event/cal57044",
+        "date": "2026-12-16T12:00",
+        "url": "https://whatson.parliament.uk/event/cal57053",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
         "title": "Welsh Affairs Committee",
-        "date": "2026-12-09T14:00",
-        "url": "https://committees.parliament.uk/event/28388",
-        "summary": "Select & Joint Committees; Room 16, Palace of Westminster; Working towards ending child poverty in Wales",
+        "date": "2026-12-16T14:00",
+        "url": "https://committees.parliament.uk/event/28389",
+        "summary": "Select & Joint Committees; Room 6, Palace of Westminster",
         "cancelled": false
       },
       {
-        "title": "Women and Equalities Committee",
-        "date": "2026-12-09T14:00",
-        "url": "https://committees.parliament.uk/event/28624",
-        "summary": "Select & Joint Committees; Room 15, Palace of Westminster; The violence against women and girls strategy",
+        "title": "Scottish Affairs Committee",
+        "date": "2026-12-16T14:00",
+        "url": "https://committees.parliament.uk/event/28547",
+        "summary": "Select & Joint Committees; The Wilson Room, Portcullis House; The dual role of the Lord Advocate",
         "cancelled": false
       },
       {
         "title": "Environmental Audit Committee",
-        "date": "2026-12-09T14:00",
-        "url": "https://committees.parliament.uk/event/28880",
+        "date": "2026-12-16T14:00",
+        "url": "https://committees.parliament.uk/event/28981",
         "summary": "Select & Joint Committees; Room 8, Palace of Westminster",
         "cancelled": false
       },
       {
+        "title": "Women and Equalities Committee",
+        "date": "2026-12-16T14:00",
+        "url": "https://committees.parliament.uk/event/29009",
+        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; The violence against women and girls strategy",
+        "cancelled": false
+      },
+      {
         "title": "Treasury Committee",
-        "date": "2026-12-09T14:00",
-        "url": "https://committees.parliament.uk/event/28991",
-        "summary": "Select & Joint Committees; The Thatcher Room, Portcullis House; Bank of England monetary policy independence at 30: Still fit for purpose?",
+        "date": "2026-12-16T14:00",
+        "url": "https://committees.parliament.uk/event/29058",
+        "summary": "Select & Joint Committees; The Grimond Room, Portcullis House; Work of the Financial Conduct Authority",
         "cancelled": false
       },
       {
-        "title": "Third Delegated Legislation Committee",
-        "date": "2026-12-09T14:30",
-        "url": "https://committees.parliament.uk/event/29030",
-        "summary": "General Committee; Room 9, Palace of Westminster; The draft Merchant Shipping (General Lighthouse Authorities) (Increase of Borrowing Limit) Order 2027",
-        "cancelled": false
-      },
-      {
-        "title": "Management of Basildon University Hospital",
-        "date": "2026-12-09T14:30",
-        "url": "https://whatson.parliament.uk/event/cal57451",
+        "title": "Government support for democracy in Georgia",
+        "date": "2026-12-16T14:30",
+        "url": "https://whatson.parliament.uk/event/cal57508",
         "summary": "Westminster Hall",
         "cancelled": false
       },
       {
-        "title": "Impact of Best Start Family Hubs ",
-        "date": "2026-12-09T16:00",
-        "url": "https://whatson.parliament.uk/event/cal57452",
+        "title": "Future of tidal energy in the UK",
+        "date": "2026-12-16T16:00",
+        "url": "https://whatson.parliament.uk/event/cal57509",
         "summary": "Westminster Hall",
         "cancelled": false
       },
       {
-        "title": "Government support for technology, innovation and economic growth in Edinburgh ",
-        "date": "2026-12-09T16:30",
-        "url": "https://whatson.parliament.uk/event/cal57486",
+        "title": "Block-booking of care home beds during the covid-19 pandemic",
+        "date": "2026-12-16T16:30",
+        "url": "https://whatson.parliament.uk/event/cal57510",
         "summary": "Westminster Hall",
         "cancelled": false
       },
       {
         "title": "Business Questions to the Leader of the House",
-        "date": "2026-12-10",
-        "url": "https://whatson.parliament.uk/event/cal57046",
+        "date": "2026-12-17",
+        "url": "https://whatson.parliament.uk/event/cal57142",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "Patient safety in maternity services and urgent care",
-        "date": "2026-12-10",
-        "url": "https://whatson.parliament.uk/event/cal57532",
+        "title": "General debate on matters to be raised before the Christmas Adjournment ",
+        "date": "2026-12-17",
+        "url": "https://whatson.parliament.uk/event/cal57478",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "National Cyber Action ",
-        "date": "2026-12-10",
-        "url": "https://whatson.parliament.uk/event/cal57533",
+        "title": "Self-inflicted and other non-natural deaths at HMP Woodhill ",
+        "date": "2026-12-17",
+        "url": "https://whatson.parliament.uk/event/cal57558",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "Select Committee Statement on the Fourth Report of the Scottish Affairs Committee, A’ Coimhead air Adhart (Looking Forward): Securing the future of Gaelic broadcasting, HC 463",
-        "date": "2026-12-10",
-        "url": "https://whatson.parliament.uk/event/cal57424",
+        "title": "Digital, Culture, Media and Sport (including Topical Questions)",
+        "date": "2026-12-17T09:30",
+        "url": "https://whatson.parliament.uk/event/cal57054",
         "summary": "Main Chamber",
         "cancelled": false
       },
       {
-        "title": "General Debate on the Global Fight against HIV",
-        "date": "2026-12-10",
-        "url": "https://whatson.parliament.uk/event/cal57410",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "General Debate on the Impact of Energy Policy on the UK Economy",
-        "date": "2026-12-10",
-        "url": "https://whatson.parliament.uk/event/cal57411",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "BBC funding",
-        "date": "2026-12-10",
-        "url": "https://whatson.parliament.uk/event/cal57484",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Public Accounts Committee",
-        "date": "2026-12-10T09:30",
-        "url": "https://committees.parliament.uk/event/28956",
-        "summary": "Select & Joint Committees; The Grimond Room, Portcullis House; Whole of Government Accounts 2024-25",
-        "cancelled": false
-      },
-      {
-        "title": "Transport (including Topical Questions)",
-        "date": "2026-12-10T09:30",
-        "url": "https://whatson.parliament.uk/event/cal57045",
-        "summary": "Main Chamber",
-        "cancelled": false
-      },
-      {
-        "title": "Independent press regulation",
-        "date": "2026-12-10T13:30",
-        "url": "https://whatson.parliament.uk/event/cal57399",
+        "title": "Future of the BBC",
+        "date": "2026-12-17T13:30",
+        "url": "https://whatson.parliament.uk/event/cal57426",
         "summary": "Westminster Hall",
         "cancelled": false
       },
       {
-        "title": "Disabled children's social care",
-        "date": "2026-12-10T15:00",
-        "url": "https://whatson.parliament.uk/event/cal57400",
+        "title": "Priorities for the next National Autism Strategy",
+        "date": "2026-12-17T15:00",
+        "url": "https://whatson.parliament.uk/event/cal57427",
         "summary": "Westminster Hall",
         "cancelled": false
       }
     ],
-    "note": "Commons business for 2026-12-07 to 2026-12-13. This is the House’s schedule, not Sonia Kumar’s diary or evidence of her attendance."
+    "note": "Commons business for 2026-12-14 to 2026-12-20. This is the House’s schedule, not Sonia Kumar’s diary or evidence of her attendance."
   }
 }

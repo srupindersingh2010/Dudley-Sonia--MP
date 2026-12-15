@@ -1,8 +1,8 @@
 {
   "key": "boundary",
   "source": "https://members-api.parliament.uk/api/Location/Constituency/4019/Geometry",
-  "retrieved_at": "2026-12-13T22:25:47+00:00",
-  "checked_at": "2026-12-13T22:25:47+00:00",
+  "retrieved_at": "2026-12-15T02:59:26+00:00",
+  "checked_at": "2026-12-15T02:59:26+00:00",
   "status": "ok",
   "error": null,
   "data": {
