@@ -1,8 +1,8 @@
 {
   "key": "whatson",
   "source": "https://whatson.parliament.uk/",
-  "retrieved_at": "2026-12-16T02:42:58+00:00",
-  "checked_at": "2026-12-16T02:42:58+00:00",
+  "retrieved_at": "2026-12-16T17:40:35+00:00",
+  "checked_at": "2026-12-16T17:40:35+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -281,6 +281,13 @@
         "cancelled": false
       },
       {
+        "title": "The BBC Charter Review White Paper — Our National Broadcaster: Personal, Local, Universal ",
+        "date": "2026-12-16",
+        "url": "https://whatson.parliament.uk/event/cal57635",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
         "title": "National register of asylum accommodation",
         "date": "2026-12-16",
         "url": "https://whatson.parliament.uk/event/cal57402",
@@ -288,9 +295,23 @@
         "cancelled": false
       },
       {
+        "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [Lords]: Programme (No. 2)",
+        "date": "2026-12-16",
+        "url": "https://whatson.parliament.uk/event/cal57636",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
         "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [Lords]: Remaining stages ",
         "date": "2026-12-16",
         "url": "https://whatson.parliament.uk/event/cal57476",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Business of the House (today)",
+        "date": "2026-12-16",
+        "url": "https://whatson.parliament.uk/event/cal57637",
         "summary": "Main Chamber",
         "cancelled": false
       },
