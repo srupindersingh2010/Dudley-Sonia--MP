@@ -1,8 +1,8 @@
 {
   "key": "member",
   "source": "https://members-api.parliament.uk/api/Members/5274",
-  "retrieved_at": "2026-12-15T02:59:26+00:00",
-  "checked_at": "2026-12-15T02:59:26+00:00",
+  "retrieved_at": "2026-12-16T02:42:58+00:00",
+  "checked_at": "2026-12-16T02:42:58+00:00",
   "status": "ok",
   "error": null,
   "data": {

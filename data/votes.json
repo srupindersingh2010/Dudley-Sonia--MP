@@ -1,8 +1,8 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-15T02:59:26+00:00",
-  "checked_at": "2026-12-15T02:59:26+00:00",
+  "retrieved_at": "2026-12-16T02:42:58+00:00",
+  "checked_at": "2026-12-16T02:42:58+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -14,7 +14,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2530,
-        "publication_updated": "2026-12-14T19:53:27"
+        "publication_updated": "2026-12-15T14:39:48"
       },
       {
         "title": "Highways (Financing) Bill: Amendment 72",
@@ -23,7 +23,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2529,
-        "publication_updated": "2026-12-14T19:42:46"
+        "publication_updated": "2026-12-15T13:18:04"
       },
       {
         "title": "Highways (Financing) Bill Report: New Clause 7",
@@ -32,7 +32,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2528,
-        "publication_updated": "2026-12-14T20:26:25"
+        "publication_updated": "2026-12-15T16:55:15"
       },
       {
         "title": "Opposition Day: BBC funding",
@@ -167,7 +167,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2510,
-        "publication_updated": "2026-12-03T12:41:45"
+        "publication_updated": "2026-12-15T15:00:40"
       },
       {
         "title": "Finance Bill Committee: Amendment 13",
@@ -233,8 +233,8 @@
         "publication_updated": "2026-12-01T15:23:09"
       }
     ],
-    "period_start": "2026-09-16",
-    "period_end": "2026-12-15",
+    "period_start": "2026-09-17",
+    "period_end": "2026-12-16",
     "total_divisions": 25,
     "recorded_votes": 23,
     "participation_percent": 92.0,

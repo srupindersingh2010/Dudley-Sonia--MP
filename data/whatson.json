@@ -1,8 +1,8 @@
 {
   "key": "whatson",
   "source": "https://whatson.parliament.uk/",
-  "retrieved_at": "2026-12-15T02:59:26+00:00",
-  "checked_at": "2026-12-15T02:59:26+00:00",
+  "retrieved_at": "2026-12-16T02:42:58+00:00",
+  "checked_at": "2026-12-16T02:42:58+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -96,6 +96,20 @@
         "date": "2026-12-14T18:00",
         "url": "https://whatson.parliament.uk/event/cal57248",
         "summary": "Westminster Hall",
+        "cancelled": false
+      },
+      {
+        "title": "To ask the Secretary of State for Health and Social Care if she will make a statement on social care reform and the interim report of the Casey Commission",
+        "date": "2026-12-15",
+        "url": "https://whatson.parliament.uk/event/cal57613",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Update on AI and AI resilience ",
+        "date": "2026-12-15",
+        "url": "https://whatson.parliament.uk/event/cal57614",
+        "summary": "Main Chamber",
         "cancelled": false
       },
       {
@@ -281,7 +295,7 @@
         "cancelled": false
       },
       {
-        "title": "Opposition Day (Seventh Allotted Day. Second Part). Debate on a Motion in the name of the Official Opposition. Subject to be announced ",
+        "title": "Defence spending",
         "date": "2026-12-16",
         "url": "https://whatson.parliament.uk/event/cal57477",
         "summary": "Main Chamber",
@@ -393,9 +407,9 @@
         "cancelled": false
       },
       {
-        "title": "Government support for democracy in Georgia",
+        "title": "No debate",
         "date": "2026-12-16T14:30",
-        "url": "https://whatson.parliament.uk/event/cal57508",
+        "url": "https://whatson.parliament.uk/event/cal57624",
         "summary": "Westminster Hall",
         "cancelled": false
       },
