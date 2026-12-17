@@ -1,12 +1,30 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-16T17:40:35+00:00",
-  "checked_at": "2026-12-16T17:40:35+00:00",
+  "retrieved_at": "2026-12-17T13:53:54+00:00",
+  "checked_at": "2026-12-17T13:53:54+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
+      {
+        "title": "Government Amendment to Opposition day debate on Defence spending",
+        "date": "2026-12-16T20:18:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2537",
+        "summary": "Aye",
+        "vote": "Aye",
+        "division_id": 2537,
+        "publication_updated": "2026-12-16T21:02:24"
+      },
+      {
+        "title": "Opposition day: Defence spending",
+        "date": "2026-12-16T20:05:00",
+        "url": "https://votes.parliament.uk/votes/commons/division/2536",
+        "summary": "No",
+        "vote": "No",
+        "division_id": 2536,
+        "publication_updated": "2026-12-16T21:18:42"
+      },
       {
         "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: Amendment 5",
         "date": "2026-12-16T16:55:00",
@@ -50,7 +68,7 @@
         "summary": "No recorded vote",
         "vote": "No recorded vote",
         "division_id": 2531,
-        "publication_updated": "2026-12-16T14:41:31"
+        "publication_updated": "2026-12-17T12:20:52"
       },
       {
         "title": "Highways (Financing) Bill Report: Amendment 6",
@@ -86,7 +104,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2526,
-        "publication_updated": "2026-12-09T19:12:23"
+        "publication_updated": "2026-12-16T18:55:39"
       },
       {
         "title": "Opposition day: Curriculum review",
@@ -213,28 +231,10 @@
         "vote": "No",
         "division_id": 2510,
         "publication_updated": "2026-12-15T15:00:40"
-      },
-      {
-        "title": "Finance Bill Committee: Amendment 13",
-        "date": "2026-12-01T18:38:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2509",
-        "summary": "No",
-        "vote": "No",
-        "division_id": 2509,
-        "publication_updated": "2026-12-03T12:25:51"
-      },
-      {
-        "title": "Finance Bill Committee: Clause 98 stand part",
-        "date": "2026-12-01T18:23:00",
-        "url": "https://votes.parliament.uk/votes/commons/division/2508",
-        "summary": "Aye",
-        "vote": "Aye",
-        "division_id": 2508,
-        "publication_updated": "2026-12-03T12:25:09"
       }
     ],
-    "period_start": "2026-09-17",
-    "period_end": "2026-12-16",
+    "period_start": "2026-09-18",
+    "period_end": "2026-12-17",
     "total_divisions": 25,
     "recorded_votes": 23,
     "participation_percent": 92.0,

@@ -1,8 +1,8 @@
 {
   "key": "whatson",
   "source": "https://whatson.parliament.uk/",
-  "retrieved_at": "2026-12-16T17:40:35+00:00",
-  "checked_at": "2026-12-16T17:40:35+00:00",
+  "retrieved_at": "2026-12-17T13:53:54+00:00",
+  "checked_at": "2026-12-17T13:53:54+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -452,6 +452,20 @@
         "title": "Business Questions to the Leader of the House",
         "date": "2026-12-17",
         "url": "https://whatson.parliament.uk/event/cal57142",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Ten Year Plan to Take Back Control",
+        "date": "2026-12-17",
+        "url": "https://whatson.parliament.uk/event/cal57647",
+        "summary": "Main Chamber",
+        "cancelled": false
+      },
+      {
+        "title": "Provisional Local Government Finance Settlement 2027-28 ",
+        "date": "2026-12-17",
+        "url": "https://whatson.parliament.uk/event/cal57648",
         "summary": "Main Chamber",
         "cancelled": false
       },

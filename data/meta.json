@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T17:40:35.990713+00:00",
+  "checked_at": "2026-12-17T13:53:54.709761+00:00",
   "timezone": "Europe/London",
   "sources": {
     "bills": "ok",
@@ -21,7 +21,7 @@
     "profile": "ok",
     "profile_census": "ok",
     "questions": "ok",
-    "speeches": "ok",
+    "speeches": "stale",
     "useful_links": "ok",
     "votes": "ok",
     "whatson": "ok",
