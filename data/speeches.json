@@ -1,12 +1,22 @@
 {
   "key": "speeches",
   "source": "https://hansard.parliament.uk/search/Contributions?memberId=5274",
-  "retrieved_at": "2026-12-16T17:40:35+00:00",
-  "checked_at": "2026-12-17T13:53:54+00:00",
-  "status": "stale",
-  "error": "ReadTimeout",
+  "retrieved_at": "2026-12-18T13:30:16+00:00",
+  "checked_at": "2026-12-18T13:30:16+00:00",
+  "status": "ok",
+  "error": null,
   "data": {
     "items": [
+      {
+        "title": "Topical Questions",
+        "date": "2026-12-17",
+        "url": "https://hansard.parliament.uk/Commons/2026-12-17/debates/0B26836C-F58D-4E29-A698-AAF9F5803B95/TopicalQuestions#contribution-7F4BD85F-32BA-41F1-B10A-D8D3A69532CF",
+        "summary": "T7. Dudley has one of the country’s highest levels of young people not in education, employment or training. Barriers to learning and work often begin early, and youth centres can help break them down. Will my right hon. Friend back my ambition for a youth centre at Russells Hall Estate with investment so that young people have somewhere safe to learn, grow and thrive?",
+        "section": "Commons Chamber",
+        "member_id": 5274,
+        "id": "7F4BD85F-32BA-41F1-B10A-D8D3A69532CF",
+        "quote": true
+      },
       {
         "title": "Artificial Intelligence",
         "date": "2026-12-15",
@@ -196,19 +206,9 @@
         "member_id": 5274,
         "id": "16799B1C-A2D8-4300-81F3-BE1BBC5C5496",
         "quote": true
-      },
-      {
-        "title": "AI: Emerging Risks",
-        "date": "2026-11-19",
-        "url": "https://hansard.parliament.uk/Commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/AIEmergingRisks#contribution-EFEA0F0D-5B0D-4826-8BCD-3F2F630C8911",
-        "summary": "I do not think it is just about working with one particular country, the EU or the US; it has to be international collaboration, which is what the Financial Action Task Force looks at. I agree that middle powers that have good relationships and believe in international law should be leading the way.\r\n\r\nThis debate is about humanity and morality, and the question is this: where should Britain position itself in the global revolution of AI?",
-        "section": "Commons Chamber",
-        "member_id": 5274,
-        "id": "EFEA0F0D-5B0D-4826-8BCD-3F2F630C8911",
-        "quote": true
       }
     ],
-    "total": 226,
+    "total": 227,
     "note": "Latest 20 spoken contributions, including oral questions and interventions. Extracts are Sonia Kumar’s words in the official record, not site commentary. Follow the source link for the full debate and context."
   }
 }
