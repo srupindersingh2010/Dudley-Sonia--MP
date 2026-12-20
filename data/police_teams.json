@@ -1,8 +1,8 @@
 {
   "key": "police_teams",
   "source": "https://data.police.uk/docs/method/neighbourhoods/",
-  "retrieved_at": "2026-12-19T12:52:22+00:00",
-  "checked_at": "2026-12-19T12:52:22+00:00",
+  "retrieved_at": "2026-12-20T12:57:38+00:00",
+  "checked_at": "2026-12-20T12:57:38+00:00",
   "status": "ok",
   "error": null,
   "data": {
