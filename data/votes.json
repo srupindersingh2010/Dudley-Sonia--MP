@@ -1,8 +1,8 @@
 {
   "key": "votes",
   "source": "https://votes.parliament.uk/votes/commons",
-  "retrieved_at": "2026-12-21T16:27:40+00:00",
-  "checked_at": "2026-12-21T16:27:40+00:00",
+  "retrieved_at": "2026-12-22T14:43:18+00:00",
+  "checked_at": "2026-12-22T14:43:18+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -23,7 +23,7 @@
         "summary": "No",
         "vote": "No",
         "division_id": 2536,
-        "publication_updated": "2026-12-16T21:18:42"
+        "publication_updated": "2026-12-22T09:57:47"
       },
       {
         "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: Amendment 5",
@@ -233,8 +233,8 @@
         "publication_updated": "2026-12-15T15:00:40"
       }
     ],
-    "period_start": "2026-09-22",
-    "period_end": "2026-12-21",
+    "period_start": "2026-09-23",
+    "period_end": "2026-12-22",
     "total_divisions": 25,
     "recorded_votes": 23,
     "participation_percent": 92.0,

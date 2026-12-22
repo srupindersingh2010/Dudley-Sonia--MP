@@ -1,20 +1,20 @@
 {
   "key": "news",
   "source": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-  "retrieved_at": "2026-12-21T16:27:40+00:00",
-  "checked_at": "2026-12-21T16:27:40+00:00",
+  "retrieved_at": "2026-12-22T14:43:18+00:00",
+  "checked_at": "2026-12-22T14:43:18+00:00",
   "status": "ok",
   "error": null,
   "data": {
     "items": [
       {
-        "title": "Sonia Kumar Column December 16 - dudleynews.co.uk",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iNHF5emFzVXhvNlNsN0NTTTNDdXRiOEFpcnViSDNTM1AwMHFQT2ZLUTJmZlZIaUw1OEVWYXFMdEQwbElzalk2WW0yak55eXdIdjYwaVJvWmVBeHJoaHBUaFhPZHZScHZsU2VJYmZXTGZWeTI2Q0JDN05aaVZsZWs?oc=5",
+        "title": "Sonia Kumar Column December 16 - Stourbridge News",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTjJ3OFpnZ2l3RE9lOFBGWGJkelpIX0V4THd1bHlUbnhlaHR4OXBTQ0Nid3Q3a2VyMERrOHdxTWxXR3BmMHBFYUZHTHA3Qk91OC02LXJ1c2htSFFBSHhlMG9NZ3dMOEtxdS1zT3ZZcUh3TVNMME1uQm8xWWJtMk1mVHI3NTgtZw?oc=5",
         "date": "2026-12-16T17:35:46+00:00",
-        "publisher": "dudleynews.co.uk",
-        "summary": "dudleynews.co.uk — read the original article.",
+        "publisher": "Stourbridge News",
+        "summary": "Stourbridge News — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "Sonia Kumar demands better training and data on domestic abuse of older people - www.labourhome.co.uk",
@@ -23,7 +23,7 @@
         "publisher": "www.labourhome.co.uk",
         "summary": "www.labourhome.co.uk — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "Sonia Kumar MP supports plans to upgrade visitor facilities at Wren's Nest - dudleynews.co.uk",
@@ -32,7 +32,7 @@
         "publisher": "dudleynews.co.uk",
         "summary": "dudleynews.co.uk — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "MPs Sonia Kumar and Alex Ballinger see how Dudley Reservists train for drone warfare - Halesowen News",
@@ -41,7 +41,7 @@
         "publisher": "Halesowen News",
         "summary": "Halesowen News — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "Sonia Kumar - Politics.co.uk",
@@ -50,16 +50,7 @@
         "publisher": "Politics.co.uk",
         "summary": "Politics.co.uk — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
-      },
-      {
-        "title": "Sonia Kumar MP - Backing the people who keep Dudley going - dudleynews.co.uk",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTUZYTXAxMUM0S3hBT3pQRjhpWHZoVU53enY5NVBMN0c1Y1l5U0JpQ2k1dVBCT1pBeE91dFVHQzZlUk5QNVRCYVJXVFNmTE5PVnh2TUtiZnNNT3l3R04zUEpMRHpYUTl4MVdHZzFrXzFWTVlfbVVkczl3SUJvdjFYRUZyVDZsYzBucFNDWjYzMFoyQVd4T0Z2Vg?oc=5",
-        "date": "2026-09-17T07:00:00+00:00",
-        "publisher": "dudleynews.co.uk",
-        "summary": "dudleynews.co.uk — read the original article.",
-        "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "Sonia Kumar MP backs health hub plan for Dudley town centre - dudleynews.co.uk",
@@ -68,7 +59,7 @@
         "publisher": "dudleynews.co.uk",
         "summary": "dudleynews.co.uk — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "Residents invited to meet with Dudley MP Sonia Kumar this weekend - dudleynews.co.uk",
@@ -77,7 +68,25 @@
         "publisher": "dudleynews.co.uk",
         "summary": "dudleynews.co.uk — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
+      },
+      {
+        "title": "tgthr. appoints Shamima Pereira and Sonia Kumar in leadership roles - Exchange4Media",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOajJWQjd3dlMtU2I4dFJQeUtTajAxTEFXU1A2XzQtZXJfTGhlcll3czZzU05OdmJBQ0FLUEI4cUN2a0djSDNjaTg1U0lBNzJRb3hXTFRfWklaSzR1R0VVYUdHa2ZPVVFIc2tBZnlBUjFuU0o3cW5XZkNxQ25rNXVoU3NnRjNMYkxROGxQaUNZWTJaazh4WlpoWWtaTm42S0ZkYTZxRXYxNXdDY0dwMXMtdEtyNEdwckZTZzJFY1ZvdUhXNVlnWm02MUNR?oc=5",
+        "date": "2026-04-28T07:00:00+00:00",
+        "publisher": "Exchange4Media",
+        "summary": "Exchange4Media — read the original article.",
+        "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
+      },
+      {
+        "title": "Shamima Pereira and Sonia Kumar take up leadership roles at tgthr - IMPACT Magazine",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWFuaTlId0dTRE1SZF84Y040SUFRcEJFd1VhbGtzQzN6N3FFdFhTUkJtaVRnVG5qOGZ3Z3AxT0RYUWZvbk16VlJtLWlqVlJnN2FBejZwaEtkeWZ0NUNtc0F2YS11YzJwTFBRZ0ZsSFNIVUFONlJGa3NuUWJQVzFhNHFoYWR1Qm9ES2FXS3RFMVY3dHdmYVFQVUNrRlJwdkRTYWI5SEtSbnhJbC1ycnNHaTVUblFzTDlyaVR6aExn?oc=5",
+        "date": "2026-04-28T07:00:00+00:00",
+        "publisher": "IMPACT Magazine",
+        "summary": "IMPACT Magazine — read the original article.",
+        "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "Tgthr appoints Shamima Pereira as business head and Sonia Kumar as AVP strategy and brand solutions lead - ET BrandEquity",
@@ -86,7 +95,7 @@
         "publisher": "ET BrandEquity",
         "summary": "ET BrandEquity — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "The House | Sonia Kumar MP On Training Physiotherapists In A War Zone And Why She Quit The NHS - Politics Home",
@@ -95,7 +104,16 @@
         "publisher": "Politics Home",
         "summary": "Politics Home — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
+      },
+      {
+        "title": "Sonia Kumar MP: ‘How Britain’s leaky loos waste over a billion litres every day’ - Politics.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHdNa1UyZFAtYmRJT2s4eHlndnVhYzhtWkFYYjRuSFNDUl9Gb0lMTGl5RXVxdmhSX3RUcmhqZmRmWTNPcTVGQ2ZEdFNndGlSVkdQN1hFbG15WnhVTV9xNXZFRDNNQkVXU19UYWQzZ19BakFVOUZqNE5XVXN5VEVZczFtR3hGMHFpT1dKbDRYdHc0Zm43ZG16QVlfTzlsM3Z6WE5saHdQWUVQek1GelBZSEdB?oc=5",
+        "date": "2025-11-25T08:00:00+00:00",
+        "publisher": "Politics.co.uk",
+        "summary": "Politics.co.uk — read the original article.",
+        "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "CSP member Sonia Kumar champions physiotherapy in parliament debate - The Chartered Society of Physiotherapy",
@@ -104,7 +122,7 @@
         "publisher": "The Chartered Society of Physiotherapy",
         "summary": "The Chartered Society of Physiotherapy — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "MP Sonia Kumar kicks off 2025 by celebrating Dudley - Stourbridge News",
@@ -113,7 +131,7 @@
         "publisher": "Stourbridge News",
         "summary": "Stourbridge News — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "MP Sonia Kumar champions MSK physiotherapy in parliament - The Chartered Society of Physiotherapy",
@@ -122,7 +140,7 @@
         "publisher": "The Chartered Society of Physiotherapy",
         "summary": "The Chartered Society of Physiotherapy — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "Dudley’s new Labour MP Sonia Kumar says trust was a big part of her victory - Birmingham Live",
@@ -131,7 +149,16 @@
         "publisher": "Birmingham Live",
         "summary": "Birmingham Live — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
+      },
+      {
+        "title": "Sonia Kumar - taking the long view - Imperial College London",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSWs5eUllczlpY1JLa1Z5NjctbWJ1Y2NGVFN1TkpGZVlmXzNTdmtKV2t6ZFJjU1NMeXYtclBYQ1BHWGdTZGlMQzFzNkFDU0wyeV9BU2hFa2N2MDlTVFBfTERPcHZKdUhjeU5JVThpbEVaaEtoTXdSX2MzOHp1dlBSakg1dnJ4VUNWbV8xNk10U3lXYUxWN1NyQ3g0R3R6Z01vbEs3aEVjR0ZNTHJIMUY5QjExVFpmLUhMc0Y1NVlNM3ctSmlmeDNtQy12SVNieXNhQmM5cHBCNlQ2bTdBOGdLUDdUR1c2U1gzQXd6Tg?oc=5",
+        "date": "2024-02-28T05:24:59+00:00",
+        "publisher": "Imperial College London",
+        "summary": "Imperial College London — read the original article.",
+        "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "title": "7. Dr Sonia Kumar - Pulse Today",
@@ -140,7 +167,7 @@
         "publisher": "Pulse Today",
         "summary": "Pulse Today — read the original article.",
         "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
-        "source_retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "source_retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       }
     ],
     "source_checks": [
@@ -154,28 +181,28 @@
         "url": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml",
         "status": "ok",
         "matching_items": 0,
-        "retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       {
         "url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en",
         "status": "ok",
-        "matching_items": 15,
-        "retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "matching_items": 18,
+        "retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       }
     ],
     "feed_cache": {
       "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml": {
         "items": [],
-        "retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       },
       "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en": {
         "items": [
           {
-            "title": "Sonia Kumar Column December 16 - dudleynews.co.uk",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iNHF5emFzVXhvNlNsN0NTTTNDdXRiOEFpcnViSDNTM1AwMHFQT2ZLUTJmZlZIaUw1OEVWYXFMdEQwbElzalk2WW0yak55eXdIdjYwaVJvWmVBeHJoaHBUaFhPZHZScHZsU2VJYmZXTGZWeTI2Q0JDN05aaVZsZWs?oc=5",
+            "title": "Sonia Kumar Column December 16 - Stourbridge News",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTjJ3OFpnZ2l3RE9lOFBGWGJkelpIX0V4THd1bHlUbnhlaHR4OXBTQ0Nid3Q3a2VyMERrOHdxTWxXR3BmMHBFYUZHTHA3Qk91OC02LXJ1c2htSFFBSHhlMG9NZ3dMOEtxdS1zT3ZZcUh3TVNMME1uQm8xWWJtMk1mVHI3NTgtZw?oc=5",
             "date": "2026-12-16T17:35:46+00:00",
-            "publisher": "dudleynews.co.uk",
-            "summary": "dudleynews.co.uk — read the original article.",
+            "publisher": "Stourbridge News",
+            "summary": "Stourbridge News — read the original article.",
             "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en"
           },
           {
@@ -219,14 +246,6 @@
             "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en"
           },
           {
-            "title": "Sonia Kumar MP - Backing the people who keep Dudley going - dudleynews.co.uk",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTUZYTXAxMUM0S3hBT3pQRjhpWHZoVU53enY5NVBMN0c1Y1l5U0JpQ2k1dVBCT1pBeE91dFVHQzZlUk5QNVRCYVJXVFNmTE5PVnh2TUtiZnNNT3l3R04zUEpMRHpYUTl4MVdHZzFrXzFWTVlfbVVkczl3SUJvdjFYRUZyVDZsYzBucFNDWjYzMFoyQVd4T0Z2Vg?oc=5",
-            "date": "2026-09-17T07:00:00+00:00",
-            "publisher": "dudleynews.co.uk",
-            "summary": "dudleynews.co.uk — read the original article.",
-            "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en"
-          },
-          {
             "title": "Sonia Kumar MP backs health hub plan for Dudley town centre - dudleynews.co.uk",
             "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRjlHMU8xQnk5NGc0WFJzV1d2RzJZU0RUVHJWMTNlOVNwcW9iYTRSYTBoMlQ5QVZVb3lHOEFGbF9GME5YMUM2NjhVT1RXcUh6a3BOVUgtbURfN3ZXWjhjcDVFZHFEYU1leTZCbGxuNXdnNWo1TkpZUGg2Q1M3cDJEQjQ5T3VfUXVlcy1OX18zY1lCUExPR1E?oc=5",
             "date": "2026-06-27T07:00:00+00:00",
@@ -256,6 +275,38 @@
             "date": "2025-02-28T08:00:00+00:00",
             "publisher": "The Chartered Society of Physiotherapy",
             "summary": "The Chartered Society of Physiotherapy — read the original article.",
+            "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en"
+          },
+          {
+            "title": "tgthr. appoints Shamima Pereira and Sonia Kumar in leadership roles - Exchange4Media",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOajJWQjd3dlMtU2I4dFJQeUtTajAxTEFXU1A2XzQtZXJfTGhlcll3czZzU05OdmJBQ0FLUEI4cUN2a0djSDNjaTg1U0lBNzJRb3hXTFRfWklaSzR1R0VVYUdHa2ZPVVFIc2tBZnlBUjFuU0o3cW5XZkNxQ25rNXVoU3NnRjNMYkxROGxQaUNZWTJaazh4WlpoWWtaTm42S0ZkYTZxRXYxNXdDY0dwMXMtdEtyNEdwckZTZzJFY1ZvdUhXNVlnWm02MUNR?oc=5",
+            "date": "2026-04-28T07:00:00+00:00",
+            "publisher": "Exchange4Media",
+            "summary": "Exchange4Media — read the original article.",
+            "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en"
+          },
+          {
+            "title": "Sonia Kumar - taking the long view - Imperial College London",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSWs5eUllczlpY1JLa1Z5NjctbWJ1Y2NGVFN1TkpGZVlmXzNTdmtKV2t6ZFJjU1NMeXYtclBYQ1BHWGdTZGlMQzFzNkFDU0wyeV9BU2hFa2N2MDlTVFBfTERPcHZKdUhjeU5JVThpbEVaaEtoTXdSX2MzOHp1dlBSakg1dnJ4VUNWbV8xNk10U3lXYUxWN1NyQ3g0R3R6Z01vbEs3aEVjR0ZNTHJIMUY5QjExVFpmLUhMc0Y1NVlNM3ctSmlmeDNtQy12SVNieXNhQmM5cHBCNlQ2bTdBOGdLUDdUR1c2U1gzQXd6Tg?oc=5",
+            "date": "2024-02-28T05:24:59+00:00",
+            "publisher": "Imperial College London",
+            "summary": "Imperial College London — read the original article.",
+            "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en"
+          },
+          {
+            "title": "Shamima Pereira and Sonia Kumar take up leadership roles at tgthr - IMPACT Magazine",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWFuaTlId0dTRE1SZF84Y040SUFRcEJFd1VhbGtzQzN6N3FFdFhTUkJtaVRnVG5qOGZ3Z3AxT0RYUWZvbk16VlJtLWlqVlJnN2FBejZwaEtkeWZ0NUNtc0F2YS11YzJwTFBRZ0ZsSFNIVUFONlJGa3NuUWJQVzFhNHFoYWR1Qm9ES2FXS3RFMVY3dHdmYVFQVUNrRlJwdkRTYWI5SEtSbnhJbC1ycnNHaTVUblFzTDlyaVR6aExn?oc=5",
+            "date": "2026-04-28T07:00:00+00:00",
+            "publisher": "IMPACT Magazine",
+            "summary": "IMPACT Magazine — read the original article.",
+            "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en"
+          },
+          {
+            "title": "Sonia Kumar MP: ‘How Britain’s leaky loos waste over a billion litres every day’ - Politics.co.uk",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHdNa1UyZFAtYmRJT2s4eHlndnVhYzhtWkFYYjRuSFNDUl9Gb0lMTGl5RXVxdmhSX3RUcmhqZmRmWTNPcTVGQ2ZEdFNndGlSVkdQN1hFbG15WnhVTV9xNXZFRDNNQkVXU19UYWQzZ19BakFVOUZqNE5XVXN5VEVZczFtR3hGMHFpT1dKbDRYdHc0Zm43ZG16QVlfTzlsM3Z6WE5saHdQWUVQek1GelBZSEdB?oc=5",
+            "date": "2025-11-25T08:00:00+00:00",
+            "publisher": "Politics.co.uk",
+            "summary": "Politics.co.uk — read the original article.",
             "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en"
           },
           {
@@ -291,7 +342,7 @@
             "source_url": "https://news.google.com/rss/search?q=%22Sonia+Kumar%22&hl=en-GB&gl=GB&ceid=GB:en"
           }
         ],
-        "retrieved_at": "2026-12-21T16:27:40.753440+00:00"
+        "retrieved_at": "2026-12-22T14:43:18.575804+00:00"
       }
     },
     "note": "Headlines mentioning Sonia Kumar, with links to publishers. Google News RSS supplements the BBC regional feed; it may include opinion or wider coverage. No article text is republished. Unavailable feeds: https://sonia-kumar.co.uk/feed/. Last successful feed records retained where available."

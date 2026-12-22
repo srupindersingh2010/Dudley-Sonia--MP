@@ -1,8 +1,8 @@
 {
   "key": "police_teams",
   "source": "https://data.police.uk/docs/method/neighbourhoods/",
-  "retrieved_at": "2026-12-21T16:27:40+00:00",
-  "checked_at": "2026-12-21T16:27:40+00:00",
+  "retrieved_at": "2026-12-22T14:43:18+00:00",
+  "checked_at": "2026-12-22T14:43:18+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -186,27 +186,27 @@
         "priorities": [
           {
             "issue": "Retail crime and Repeat Offending We will continue to tackle retail crime across Kingswinford and Pensnett, with particular focus on identifying repeat offenders and supporting businesses affected by shop theft.  Our officers will work closely with local retailers, carry out targeted patrols and use information gathered to identify those responsible.  We will take positive action where offences are identified and continue working with businesses to prevent further offending.",
-            "action": "December update:- The neighbourhood officers will continue to carry out targeted patrols in retail areas and work closely with local businesses to identify repeat offenders and emerging crime patterns.  We will use information provided by retailers and the wider community to support investigations, identify those responsible and take positive action where offences are identified.  We will work with partner agencies to explore opportunities to prevent further offending.",
-            "date": "2026-12-01T00:00:00",
-            "action_date": "2026-12-01T00:00:00"
+            "action": "December/January update:- The neighbourhood officers will continue to carry out targeted patrols in retail areas and work closely with local businesses to identify repeat offenders and emerging crime patterns.  We will use information provided by retailers and the wider community to support investigations, identify those responsible and take positive action where offences are identified.  We will work with partner agencies to explore opportunities to prevent further offending.",
+            "date": "2027-01-01T00:00:00",
+            "action_date": "2027-12-01T00:00:00"
           },
           {
             "issue": "ASB – E-bikes, E-Scooters and Off- Road Bikes We recognise the concerns raised by residents regarding the nuisance and dangerous use of e-bikes, e-scooters and off-road bikes across our neighbourhoods.  During November, our officers will focus on identifying those responsible, carving out targeted patrols and gathering intelligence to support enforcement activity.  We will continue working with partner agencies to address repeat locations and take appropriate action against those putting others at risk.",
-            "action": "December update:- Neighbourhood officers will continue to conduct targeted patrols at identified hotspot locations and gather intelligence relating to individuals involved in dangerous or anti-social use of these vehicles.  We will work with specialist policing teams and partner agencies to identify offenders, disrupt nuisance activity and use available enforcement powers, including vehicle seizure where appropriate.  Community reports will help us identify repeat locations and direct our resources effectively.",
-            "date": "2026-12-01T00:00:00",
-            "action_date": "2026-12-01T00:00:00"
+            "action": "December/January update:- Neighbourhood officers will continue to conduct targeted patrols at identified hotspot locations and gather intelligence relating to individuals involved in dangerous or anti-social use of these vehicles.  We will work with specialist policing teams and partner agencies to identify offenders, disrupt nuisance activity and use available enforcement powers, including vehicle seizure where appropriate.  Community reports will help us identify repeat locations and direct our resources effectively.",
+            "date": "2026-01-01T00:00:00",
+            "action_date": "2027-01-01T00:00:00"
           },
           {
             "issue": "Burglary and Vehicle Crime Prevention With the darker evenings now upon us, our neighbourhood teams will be focusing on preventing burglary and theft from motor vehicles across our wards.  Officers/PCSOs will carry out visible patrols in areas of concern, provide crime prevention advice and work with residents to identify suspicious activity.  We encourage our communities to report concerns so we can respond to emerging issues and target our patrols effectively.",
-            "action": "December update:- Neighbourhood officers will continue to increase their focus on residential areas and locations where burglary and vehicle crime concerns have been identified.  Officers will carry out intelligence led patrols, engage with residents and provide practical crime prevention advice.  We will work with colleagues across the force to identify emerging patterns of offending and target individuals suspected of being involved in these offences.",
-            "date": "2026-12-01T00:00:00",
-            "action_date": "2026-12-01T00:00:00"
+            "action": "December/January update:- Neighbourhood officers will continue to increase their focus on residential areas and locations where burglary and vehicle crime concerns have been identified.  Officers will carry out intelligence led patrols, engage with residents and provide practical crime prevention advice.  We will work with colleagues across the force to identify emerging patterns of offending and target individuals suspected of being involved in these offences.",
+            "date": "2027-01-01T00:00:00",
+            "action_date": "2027-01-01T00:00:00"
           },
           {
             "issue": "Road Safety and Inconsiderate Parking Road safety and inconsiderate parking continue to be concerns raised by our communities, particularly around schools, residential streets and busy junctions.  During November, our officers will focus on locations where obstructive parking and poor driving behaviour create risks for pedestrians and other road users.  We will work alongside local authority partners, engage with motorists and take enforcement action where appropriate to improve safety for everyone",
-            "action": "December update:- Officers will continue undertake patrols at locations where road safety and parking concerns have been raised, particularly around schools and residential streets. We will engage with motorists regarding inconsiderate and obstructive parking and work alongside Dudley Council and relevant enforcement teams to address persistent problems.  Where offences fall within police powers, appropriate enforcement action will be considered, with a focus on improving safety for pedestrians and other road users.",
-            "date": "2026-12-01T00:00:00",
-            "action_date": "2026-12-01T00:00:00"
+            "action": "December/January update:- Officers will continue undertake patrols at locations where road safety and parking concerns have been raised, particularly around schools and residential streets. We will engage with motorists regarding inconsiderate and obstructive parking and work alongside Dudley Council and relevant enforcement teams to address persistent problems.  Where offences fall within police powers, appropriate enforcement action will be considered, with a focus on improving safety for pedestrians and other road users.",
+            "date": "2027-01-01T00:00:00",
+            "action_date": "2027-01-01T00:00:00"
           }
         ]
       },
@@ -315,10 +315,6 @@
           {
             "name": "Mohammad Morgan",
             "rank": "PCSO"
-          },
-          {
-            "name": "George Dehar - Dedicated Neighbourhood Officer - Quarry Bank and Dudley Wood",
-            "rank": "Police Constable"
           },
           {
             "name": "Ekminder Thind",
