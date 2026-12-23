@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-22T14:43:18.575804+00:00",
+  "checked_at": "2026-12-23T14:31:20.584399+00:00",
   "timezone": "Europe/London",
   "sources": {
-    "bills": "ok",
+    "bills": "stale",
     "biography": "ok",
     "boundary": "ok",
     "community_events": "ok",
