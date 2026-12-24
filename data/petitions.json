@@ -1,8 +1,8 @@
 {
   "key": "petitions",
   "source": "https://petition.parliament.uk/petitions.json?state=open",
-  "retrieved_at": "2026-12-23T14:31:20+00:00",
-  "checked_at": "2026-12-23T14:31:20+00:00",
+  "retrieved_at": "2026-12-24T14:31:46+00:00",
+  "checked_at": "2026-12-24T14:31:46+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -12,8 +12,8 @@
         "url": "https://petition.parliament.uk/petitions/782764",
         "date": "2027-04-16",
         "local_signatures": 355,
-        "national_signatures": 228488,
-        "summary": "355 signatures from Dudley; 228,488 nationally. Closes 2027-04-16.",
+        "national_signatures": 230130,
+        "summary": "355 signatures from Dudley; 230,130 nationally. Closes 2027-04-16.",
         "ons_code": "E14001204"
       },
       {
@@ -21,8 +21,8 @@
         "url": "https://petition.parliament.uk/petitions/780269",
         "date": "2027-03-16",
         "local_signatures": 192,
-        "national_signatures": 136656,
-        "summary": "192 signatures from Dudley; 136,656 nationally. Closes 2027-03-16.",
+        "national_signatures": 136772,
+        "summary": "192 signatures from Dudley; 136,772 nationally. Closes 2027-03-16.",
         "ons_code": "E14001204"
       },
       {
@@ -30,8 +30,8 @@
         "url": "https://petition.parliament.uk/petitions/775267",
         "date": "2027-01-30",
         "local_signatures": 180,
-        "national_signatures": 184608,
-        "summary": "180 signatures from Dudley; 184,608 nationally. Closes 2027-01-30.",
+        "national_signatures": 184637,
+        "summary": "180 signatures from Dudley; 184,637 nationally. Closes 2027-01-30.",
         "ons_code": "E14001204"
       },
       {
@@ -39,8 +39,8 @@
         "url": "https://petition.parliament.uk/petitions/783423",
         "date": "2027-04-21",
         "local_signatures": 171,
-        "national_signatures": 125028,
-        "summary": "171 signatures from Dudley; 125,028 nationally. Closes 2027-04-21.",
+        "national_signatures": 125676,
+        "summary": "171 signatures from Dudley; 125,676 nationally. Closes 2027-04-21.",
         "ons_code": "E14001204"
       },
       {
@@ -48,8 +48,8 @@
         "url": "https://petition.parliament.uk/petitions/773633",
         "date": "2027-01-15",
         "local_signatures": 168,
-        "national_signatures": 101377,
-        "summary": "168 signatures from Dudley; 101,377 nationally. Closes 2027-01-15.",
+        "national_signatures": 101406,
+        "summary": "168 signatures from Dudley; 101,406 nationally. Closes 2027-01-15.",
         "ons_code": "E14001204"
       },
       {
@@ -66,8 +66,8 @@
         "url": "https://petition.parliament.uk/petitions/779197",
         "date": "2027-03-14",
         "local_signatures": 104,
-        "national_signatures": 39789,
-        "summary": "104 signatures from Dudley; 39,789 nationally. Closes 2027-03-14.",
+        "national_signatures": 39829,
+        "summary": "104 signatures from Dudley; 39,829 nationally. Closes 2027-03-14.",
         "ons_code": "E14001204"
       },
       {
@@ -75,8 +75,8 @@
         "url": "https://petition.parliament.uk/petitions/777710",
         "date": "2027-02-20",
         "local_signatures": 100,
-        "national_signatures": 97926,
-        "summary": "100 signatures from Dudley; 97,926 nationally. Closes 2027-02-20.",
+        "national_signatures": 98079,
+        "summary": "100 signatures from Dudley; 98,079 nationally. Closes 2027-02-20.",
         "ons_code": "E14001204"
       },
       {
@@ -84,8 +84,8 @@
         "url": "https://petition.parliament.uk/petitions/779519",
         "date": "2027-03-17",
         "local_signatures": 85,
-        "national_signatures": 48136,
-        "summary": "85 signatures from Dudley; 48,136 nationally. Closes 2027-03-17.",
+        "national_signatures": 48152,
+        "summary": "85 signatures from Dudley; 48,152 nationally. Closes 2027-03-17.",
         "ons_code": "E14001204"
       },
       {
@@ -93,14 +93,14 @@
         "url": "https://petition.parliament.uk/petitions/779259",
         "date": "2027-03-14",
         "local_signatures": 82,
-        "national_signatures": 109031,
-        "summary": "82 signatures from Dudley; 109,031 nationally. Closes 2027-03-14.",
+        "national_signatures": 109063,
+        "summary": "82 signatures from Dudley; 109,063 nationally. Closes 2027-03-14.",
         "ons_code": "E14001204"
       }
     ],
-    "candidate_count": 2227,
-    "examined_count": 1056,
-    "detail_requests": 463,
+    "candidate_count": 2221,
+    "examined_count": 1040,
+    "detail_requests": 395,
     "note": "Open petitions ranked by signatures recorded in Dudley (ONS E14001204), not national totals. All open-petition listing pages checked; candidates eliminated only when national signatures are below the local top-ten cutoff. Live counts can change during collection. Petition signatures are not an opinion poll."
   }
 }

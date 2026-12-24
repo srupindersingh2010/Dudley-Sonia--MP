@@ -1,10 +1,10 @@
 {
   "key": "bills",
   "source": "https://bills.parliament.uk/?SearchTerm=&MemberId=5274",
-  "retrieved_at": "2026-12-22T14:43:18+00:00",
-  "checked_at": "2026-12-23T14:31:20+00:00",
-  "status": "stale",
-  "error": "ReadTimeout",
+  "retrieved_at": "2026-12-24T14:31:46+00:00",
+  "checked_at": "2026-12-24T14:31:46+00:00",
+  "status": "ok",
+  "error": null,
   "data": {
     "items": [
       {

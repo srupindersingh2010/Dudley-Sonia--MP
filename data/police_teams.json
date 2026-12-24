@@ -1,8 +1,8 @@
 {
   "key": "police_teams",
   "source": "https://data.police.uk/docs/method/neighbourhoods/",
-  "retrieved_at": "2026-12-23T14:31:20+00:00",
-  "checked_at": "2026-12-23T14:31:20+00:00",
+  "retrieved_at": "2026-12-24T14:31:46+00:00",
+  "checked_at": "2026-12-24T14:31:46+00:00",
   "status": "ok",
   "error": null,
   "data": {
@@ -347,8 +347,8 @@
           {
             "issue": "DC3 will be visiting all retail premises within Netherton, Quarry Bank and St Thomas to provide advice, enforcement, target hardening and reassurance. Engagement and Disruption Visits to Local ASB Nominals with live civil interventions Crime and ASB Prevention Visits to Local Community Hubs / Businesses. Consideration of: Zero Tolerance ASB Partnership Operations (support of GTF, Safer Travel, Mounted, Specials, DMBC Street Wardens, DMBC ASB Team) Licensing Checks, NTE Patrols, and consideration of trading Standards Joint Visits.",
             "action": "DC3 will be visiting all retail premises within Netherton, Quarry Bank and St Thomas to provide advice, enforcement, target hardening and reassurance. Engagement and Disruption Visits to Local ASB Nominals with live civil interventions Crime and ASB Prevention Visits to Local Community Hubs / Businesses. Consideration of: Zero Tolerance ASB Partnership Operations (support of GTF, Safer Travel, Mounted, Specials, DMBC Street Wardens, DMBC ASB Team) Licensing Checks, NTE Patrols, and consideration of trading Standards Joint Visits",
-            "date": "2026-12-14T00:00:00",
-            "action_date": "2026-12-14T00:00:00"
+            "date": "2026-12-23T00:00:00",
+            "action_date": "2026-12-23T00:00:00"
           },
           {
             "issue": "Op Sceptre actions - Retailer Visits - literature hand out (One stops, Asda, local shops)",
